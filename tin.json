@@ -1,0 +1,120 @@
+{
+  "tin_nhanh": [
+    {"ngay": "2026-12-04", "gio": "07:45", "nong": false, "chu": "Pháp: sản lượng công nghiệp tháng 10 tăng 2,2 % so với tháng trước, cao hơn nhiều mức 0,5 % kỳ trước."},
+    {"ngay": "2026-12-04", "gio": "07:14", "nong": true, "chu": "Chỉ số đồng USD (DXY) lên khoảng 105,19, mức cao nhất kể từ tháng 3/2025."},
+    {"ngay": "2026-12-04", "gio": "07:04", "nong": true, "chu": "Vàng giao ngay mất hơn 100 USD trong ngày, về quanh 3.633 USD/oz (-2,68 %). Bạc giảm khoảng 6 %, còn 43,16 USD/oz.", "tin": "vang-mat-100-usd-dxy-cao-nhat-4-12-2026"},
+    {"ngay": "2026-12-04", "gio": "05:54", "nong": false, "chu": "Reuters: Ngân hàng Trung ương Nhật (BOJ) thấy áp lực giá còn tăng trong năm tới, có thể nâng lãi suất mạnh hơn thị trường đang nghĩ.", "tin": "boj-co-the-tang-lai-suat-manh-hon-du-kien"},
+    {"ngay": "2026-12-04", "gio": "05:32", "nong": true, "chu": "Vàng thủng mốc 3.660 USD/oz, giảm khoảng 2 % trong phiên."},
+    {"ngay": "2026-12-04", "gio": "05:11", "nong": true, "chu": "Doanh thu OpenAI được cho là chững lại quanh 50 tỷ USD; hợp đồng tương lai Nasdaq giảm hơn 2 %, vàng và bạc bị kéo xuống theo.", "tin": "openai-chung-lai-keo-cong-nghe-va-vang"},
+    {"ngay": "2026-12-04", "gio": "05:09", "nong": false, "chu": "Tối nay 20:30 Mỹ công bố bảng lương phi nông nghiệp (NFP) tháng 11: dự báo 90 nghìn việc làm, kỳ trước 165 nghìn.", "tin": "nfp-thang-11-toi-nay-vang-cho-gi"},
+    {"ngay": "2026-12-04", "gio": "04:33", "nong": false, "chu": "Ấn Độ tăng lãi suất 0,5 điểm % lên 6 %, cao hơn mức dự báo 5,75 %.", "tin": "an-do-tang-lai-suat-len-6-phan-tram"},
+    {"ngay": "2026-12-04", "gio": "03:00", "nong": false, "chu": "Vàng chạm 3.700 USD/oz rồi quay đầu, giảm hơn 1 %."},
+    {"ngay": "2026-12-04", "gio": "02:58", "nong": false, "chu": "IMF: vàng không phải nơi trú ẩn tuyệt đối, cảnh báo các ngân hàng trung ương mua vàng quá đà.", "tin": "imf-canh-bao-vang-khong-phai-tru-an-tuyet-doi"},
+    {"ngay": "2026-12-04", "gio": "02:30", "nong": false, "chu": "CEO Nvidia Jensen Huang bị Thượng viện Mỹ chất vấn suốt 3 giờ về kiểm soát xuất khẩu chip AI."},
+    {"ngay": "2026-12-03", "gio": "16:05", "nong": false, "chu": "Bạc tăng mạnh khoảng 5 %, lên 46,74 USD/oz."},
+    {"ngay": "2026-12-03", "gio": "14:50", "nong": false, "chu": "Bộ trưởng Tài chính Nhật và Mỹ nhất trí phối hợp chặt về tỷ giá; Nhật sẵn sàng ra tay nếu đồng yên biến động một chiều."}
+  ],
+  "bai": [
+    {
+      "slug": "vang-mat-100-usd-dxy-cao-nhat-4-12-2026",
+      "loai": "Vàng",
+      "ngay": "2026-12-04", "gio": "07:20",
+      "tieu_de": "Giá vàng hôm nay 4/12: mất hơn 100 USD, đồng USD lên đỉnh từ tháng 3/2025",
+      "mo_ta": "Vàng giao ngay giảm về quanh 3.633 USD/oz sáng 4/12, bạc mất khoảng 6 %, trong khi chỉ số DXY lên 105,19. Thị trường chờ bảng lương NFP tối nay.",
+      "than": [
+        "Sáng 4/12 (giờ Việt Nam), vàng giao ngay giảm hơn 100 USD so với đầu ngày, xuống quanh 3.633 USD/oz, tương đương mất khoảng 2,7 %. Trước đó, giá đã chạm 3.700 USD/oz lúc 3 giờ sáng nhưng không giữ được.",
+        "Bạc còn giảm mạnh hơn: mất khoảng 6 %, về quanh 43,2 USD/oz, xoá sạch phần tăng 5 % của chiều 3/12.",
+        "Cùng lúc, chỉ số đồng USD (DXY) lên khoảng 105,19, cao nhất kể từ tháng 3/2025. USD mạnh thường khiến vàng đắt hơn với người mua bằng đồng tiền khác, nên giá vàng hay đi ngược với DXY.",
+        "Áp lực bán còn đến từ nhóm cổ phiếu công nghệ: tin doanh thu OpenAI chững lại làm hợp đồng tương lai Nasdaq giảm hơn 2 %, kéo theo bán tháo nhiều loại tài sản, trong đó có kim loại quý.",
+        "Sự kiện đáng chú ý nhất trong ngày là bảng lương phi nông nghiệp (NFP) tháng 11 của Mỹ lúc 20:30 tối nay. Số liệu lệch xa dự báo 90 nghìn việc làm có thể làm vàng biến động mạnh trở lại."
+      ],
+      "nguon": "Tổng hợp diễn biến giá từ VNwallstreet (t.me/tintucvnws) và dữ liệu thị trường."
+    },
+    {
+      "slug": "nfp-thang-11-toi-nay-vang-cho-gi",
+      "loai": "Lịch kinh tế",
+      "ngay": "2026-12-04", "gio": "06:30",
+      "tieu_de": "NFP tháng 11 công bố 20:30 tối nay: dự báo 90 nghìn việc làm, vàng chờ gì?",
+      "mo_ta": "Mỹ công bố bảng lương phi nông nghiệp tháng 11 lúc 20:30 ngày 4/12 (giờ VN). Dự báo 90 nghìn việc làm, thất nghiệp 4,1 %. Fed họp ngày 9/12.",
+      "than": [
+        "Lúc 20:30 tối nay (4/12, giờ Việt Nam), Bộ Lao động Mỹ công bố báo cáo việc làm tháng 11. Đây là số liệu thường làm vàng và đồng USD biến động mạnh nhất trong tháng.",
+        "Thị trường dự báo nền kinh tế Mỹ tạo thêm khoảng 90 nghìn việc làm, thấp hơn nhiều so với 165 nghìn của kỳ trước. Tỷ lệ thất nghiệp được dự báo giữ ở 4,1 %. Thu nhập bình quân theo giờ kỳ trước tăng 0,4 % so với tháng trước.",
+        "Vì sao quan trọng: nếu việc làm và tiền lương tăng mạnh hơn dự báo, lo ngại lạm phát sẽ tăng, khả năng Fed nâng lãi suất cao hơn, USD dễ mạnh lên và vàng thường chịu áp lực. Ngược lại, số liệu yếu có thể giúp vàng hồi lại.",
+        "Phía chính trị, Tổng thống Trump cho biết đã nói chuyện với Chủ tịch Fed Warsh và tiếp tục muốn hạ lãi suất. Hai mốc tiếp theo cần theo dõi: Fed họp chính sách ngày 9/12 và chỉ số giá tiêu dùng CPI ngày 10/12.",
+        "Cùng giờ 20:30 còn có số liệu việc làm Canada; 22:00 có chỉ số niềm tin tiêu dùng Michigan sơ bộ tháng 12. Xem đủ giờ, dự báo và kết quả ở trang Lịch kinh tế."
+      ],
+      "nguon": "Số dự báo tổng hợp từ VNwallstreet và lịch kinh tế Investing.com."
+    },
+    {
+      "slug": "imf-canh-bao-vang-khong-phai-tru-an-tuyet-doi",
+      "loai": "Vàng",
+      "ngay": "2026-12-04", "gio": "03:10",
+      "tieu_de": "IMF: vàng không phải nơi trú ẩn tuyệt đối, ngân hàng trung ương đang mua quá nhiều",
+      "mo_ta": "IMF chỉ ra 5 hiểu lầm phổ biến về vàng: giá trị vàng dự trữ của các ngân hàng trung ương tăng gần 4 lần từ 2018 trong khi lượng vàng chỉ tăng 8,5 %.",
+      "than": [
+        "Quỹ Tiền tệ Quốc tế (IMF) vừa đưa ra cảnh báo hiếm thấy về vàng: kim loại này không phải nơi trú ẩn an toàn trong mọi hoàn cảnh, và việc các ngân hàng trung ương mua vào đang có dấu hiệu quá đà.",
+        "Theo IMF, từ năm 2018 tới nay giá trị vàng trong dự trữ của các ngân hàng trung ương tăng gần 4 lần, nhưng lượng vàng thực tế chỉ tăng khoảng 8,5 %. Nói cách khác, phần lớn mức tăng đến từ giá chứ không phải từ việc tích trữ thêm.",
+        "IMF nêu 5 hiểu lầm phổ biến. Đáng chú ý: vàng không sinh lãi, chi phí cất giữ cao, và giá vẫn có thể giảm mạnh ngay cả khi lạm phát hoặc bất ổn tăng. Việc mua vàng trong nước quá nhiều còn kéo theo rủi ro về tiền tệ, quản trị và tham nhũng.",
+        "Lời khuyên của IMF: nắm giữ vàng nên dựa trên quản lý rủi ro, phân bổ hợp lý, thay vì coi vàng là tấm khiên tuyệt đối.",
+        "Với người giao dịch vàng, cảnh báo này nhắc rằng nhu cầu mua của các ngân hàng trung ương, một lực đỡ lớn của giá vàng mấy năm qua, có thể không kéo dài mãi."
+      ],
+      "nguon": "Nội dung báo cáo IMF, tóm tắt qua VNwallstreet (t.me/tintucvnws)."
+    },
+    {
+      "slug": "openai-chung-lai-keo-cong-nghe-va-vang",
+      "loai": "Thị trường",
+      "ngay": "2026-12-04", "gio": "05:30",
+      "tieu_de": "Doanh thu OpenAI chững lại: cổ phiếu công nghệ lao dốc, vàng và bạc bị kéo theo",
+      "mo_ta": "Doanh thu OpenAI được cho là đứng quanh 50 tỷ USD hai tháng liền, thấp hơn mục tiêu quý IV gần 20 %. Nasdaq futures giảm hơn 2 %, vàng mất mốc 3.690.",
+      "than": [
+        "Tin doanh thu của OpenAI gần như không tăng trong hai tháng gần đây, quanh 50 tỷ USD tính đến cuối tháng 11, đã gây một đợt bán mạnh trên thị trường sáng 4/12 (giờ VN). Con số này được cho là thấp hơn mục tiêu quý IV gần 20 %.",
+        "Phiên bản mô hình mới nhất của công ty cũng nhận phản hồi trái chiều, làm dấy lên lo ngại cơn sốt AI đang chậm lại và gây áp lực lên kế hoạch lên sàn của OpenAI.",
+        "Hợp đồng tương lai Nasdaq giảm hơn 2 %, S&P 500 giảm hơn 1 %. Khi chứng khoán bị bán mạnh, nhiều nhà đầu tư bán cả vàng và bạc để bù lỗ hoặc rút tiền mặt, nên kim loại quý không tăng như kỳ vọng mà giảm theo: vàng xuống dưới 3.690 USD/oz, bạc mất khoảng 3 % ngay lúc đó.",
+        "OpenAI hiện vẫn có khoảng 130 tỷ USD tiền mặt, nhưng đã cam kết chi khoảng 750 tỷ USD cho năng lực tính toán đến cuối thập kỷ, nên tốc độ tăng doanh thu là điều thị trường theo dõi rất sát."
+      ],
+      "nguon": "Tổng hợp từ VNwallstreet (t.me/tintucvnws)."
+    },
+    {
+      "slug": "boj-co-the-tang-lai-suat-manh-hon-du-kien",
+      "loai": "Forex",
+      "ngay": "2026-12-04", "gio": "06:10",
+      "tieu_de": "BOJ có thể tăng lãi suất mạnh hơn dự kiến, Nhật – Mỹ nhất trí phối hợp về đồng yên",
+      "mo_ta": "Theo Reuters, Ngân hàng Trung ương Nhật thấy áp lực giá còn tăng năm tới. Trước đó, bộ trưởng tài chính hai nước đã thống nhất phối hợp về tỷ giá.",
+      "than": [
+        "Reuters dẫn ba nguồn tin thân cận cho biết Ngân hàng Trung ương Nhật Bản (BOJ) đánh giá áp lực tăng giá sẽ còn lớn trong năm tới, do chi phí sản xuất, giá lương thực, đồng yên yếu và chi tiêu chính phủ.",
+        "Điều này mở ra khả năng BOJ nâng lãi suất nhanh hoặc mạnh hơn mức thị trường đang dự đoán.",
+        "Chiều 3/12, Bộ trưởng Tài chính Nhật Katayama Satsuki và Bộ trưởng Tài chính Mỹ Bessent đã họp trực tuyến và nhất trí phối hợp chặt chẽ về ngoại hối. Phía Nhật nói sẽ hành động quyết liệt nếu đồng yên biến động một chiều quá nhanh.",
+        "Với người giao dịch USDJPY, đây là hai tín hiệu cùng hướng ủng hộ đồng yên: lãi suất Nhật có thể tăng, và chính phủ sẵn sàng can thiệp. Dù vậy, chỉ số DXY vẫn đang ở mức cao nhất từ tháng 3/2025 nên biến động hai chiều có thể rất mạnh."
+      ],
+      "nguon": "Reuters; tổng hợp qua VNwallstreet (t.me/tintucvnws)."
+    },
+    {
+      "slug": "an-do-tang-lai-suat-len-6-phan-tram",
+      "loai": "Kinh tế",
+      "ngay": "2026-12-04", "gio": "04:40",
+      "tieu_de": "Ấn Độ bất ngờ tăng lãi suất 0,5 điểm % lên 6 %",
+      "mo_ta": "Ngân hàng Dự trữ Ấn Độ (RBI) nâng lãi suất từ 5,5 % lên 6 %, mạnh hơn dự báo 5,75 %. Tỷ lệ dự trữ bắt buộc giữ nguyên 3 %.",
+      "than": [
+        "Ngân hàng Dự trữ Ấn Độ (RBI) quyết định tăng lãi suất điều hành 0,5 điểm phần trăm, từ 5,5 % lên 6 %. Thị trường trước đó chỉ dự báo mức tăng 0,25 điểm, lên 5,75 %.",
+        "Tỷ lệ dự trữ bắt buộc của ngân hàng được giữ nguyên ở 3 %.",
+        "Ấn Độ là một trong những nước mua vàng lớn nhất thế giới. Lãi suất cao hơn thường làm đồng rupee mạnh lên nhưng cũng khiến giữ vàng kém hấp dẫn hơn so với gửi tiền, nên quyết định này đáng theo dõi với nhu cầu vàng vật chất ở châu Á.",
+        "Động thái của Ấn Độ diễn ra cùng lúc với tín hiệu thắt chặt từ Nhật Bản và kỳ vọng Fed có thể nâng lãi suất, cho thấy nhiều ngân hàng trung ương đang quay lại lo về lạm phát."
+      ],
+      "nguon": "Tổng hợp từ VNwallstreet (t.me/tintucvnws)."
+    }
+  ],
+  "lich": {
+    "ngay": "2026-12-04",
+    "muc": [
+      {"gio": "14:45", "nuoc": "EUR", "co": "🇫🇷", "su_kien": "Sản lượng công nghiệp Pháp tháng 10 (so tháng trước)", "sao": 1, "truoc": "0,5 %", "du_bao": "", "thuc_te": "2,2 %"},
+      {"gio": "17:00", "nuoc": "EUR", "co": "🇪🇺", "su_kien": "Doanh số bán lẻ Eurozone tháng 10 (so tháng trước)", "sao": 2, "truoc": "", "du_bao": "", "thuc_te": ""},
+      {"gio": "20:30", "nuoc": "USD", "co": "🇺🇸", "su_kien": "Bảng lương phi nông nghiệp (NFP) tháng 11", "sao": 3, "truoc": "165K", "du_bao": "90K", "thuc_te": ""},
+      {"gio": "20:30", "nuoc": "USD", "co": "🇺🇸", "su_kien": "Tỷ lệ thất nghiệp tháng 11", "sao": 3, "truoc": "4,1 %", "du_bao": "4,1 %", "thuc_te": ""},
+      {"gio": "20:30", "nuoc": "USD", "co": "🇺🇸", "su_kien": "Thu nhập bình quân theo giờ tháng 11 (so tháng trước)", "sao": 3, "truoc": "0,4 %", "du_bao": "0,3 %", "thuc_te": ""},
+      {"gio": "20:30", "nuoc": "CAD", "co": "🇨🇦", "su_kien": "Thay đổi việc làm Canada tháng 11", "sao": 2, "truoc": "", "du_bao": "", "thuc_te": ""},
+      {"gio": "22:00", "nuoc": "USD", "co": "🇺🇸", "su_kien": "Niềm tin tiêu dùng Michigan tháng 12 (sơ bộ)", "sao": 2, "truoc": "", "du_bao": "", "thuc_te": ""},
+      {"gio": "22:00", "nuoc": "USD", "co": "🇺🇸", "su_kien": "Kỳ vọng lạm phát 1 năm Michigan tháng 12 (sơ bộ)", "sao": 2, "truoc": "", "du_bao": "", "thuc_te": ""},
+      {"gio": "01:00", "nuoc": "USD", "co": "🇺🇸", "su_kien": "Số giàn khoan dầu Baker Hughes (rạng sáng 5/12)", "sao": 1, "truoc": "", "du_bao": "", "thuc_te": ""}
+    ]
+  }
+}

@@ -1,0 +1,532 @@
+[
+ {
+  "slug": "xauusd-la-gi",
+  "ma": "OANDA:XAUUSD",
+  "nhom": "Vàng",
+  "tieu_de": "XAUUSD là gì? Cách tính lãi lỗ 1 lot vàng cho người mới",
+  "mo_ta": "XAUUSD là giá vàng tính bằng USD cho 1 ounce. Giải thích 1 lot vàng bằng bao nhiêu, giá đi 1 USD thì lãi lỗ bao nhiêu, spread và phí giao dịch.",
+  "h1": "XAUUSD là gì?",
+  "muc": [
+   [
+    "XAUUSD nghĩa là gì",
+    [
+     "XAU là mã quốc tế của vàng, USD là đô la Mỹ. XAUUSD là giá 1 ounce vàng (khoảng 31,1 gam) tính bằng USD. Khi bạn thấy XAUUSD = 3.650 nghĩa là 1 ounce vàng đang có giá 3.650 USD.",
+     "Đây là mã vàng được giao dịch nhiều nhất trên các sàn forex và CFD, giá chạy gần như 24 giờ từ thứ Hai đến rạng sáng thứ Bảy (giờ Việt Nam)."
+    ]
+   ],
+   [
+    "1 lot vàng bằng bao nhiêu",
+    [
+     "Ở đa số sàn, 1 lot XAUUSD tiêu chuẩn = 100 ounce vàng. Vì vậy khi giá vàng đi 1 USD (ví dụ từ 3.650 lên 3.651), một lệnh 1 lot sẽ lãi hoặc lỗ khoảng 100 USD. Lệnh 0,1 lot là khoảng 10 USD, lệnh 0,01 lot khoảng 1 USD.",
+     "Một số sàn hoặc loại tài khoản có quy ước khác (ví dụ tài khoản cent), nên hãy xem bảng thông số hợp đồng của sàn trước khi vào lệnh."
+    ]
+   ],
+   [
+    "Spread và phí giao dịch",
+    [
+     "Spread là chênh lệch giữa giá mua và giá bán. Mỗi lệnh vào là bạn đã trả spread, cộng thêm phí hoa hồng nếu tài khoản có tính. Người giao dịch nhiều lot mỗi tháng sẽ trả tổng phí khá lớn.",
+     "Hoàn phí (backcom) giúp lấy lại một phần phí này: đăng ký qua link đối tác, sàn trả hoa hồng cho đối tác và đối tác chia lại cho bạn theo từng lot."
+    ]
+   ],
+   [
+    "Những gì làm giá vàng chạy mạnh",
+    [
+     "Đồng USD (chỉ số DXY), lãi suất của Fed, số liệu việc làm NFP, lạm phát CPI, căng thẳng địa chính trị và nhu cầu mua của các ngân hàng trung ương. Xem lịch các tin này ở trang Lịch kinh tế."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "1 lot vàng giá đi 1 USD lãi bao nhiêu?",
+    "Với 1 lot tiêu chuẩn (100 ounce), giá đi 1 USD tương đương khoảng 100 USD lãi hoặc lỗ."
+   ],
+   [
+    "XAUUSD giao dịch vào giờ nào?",
+    "Gần như 24 giờ, từ sáng thứ Hai đến rạng sáng thứ Bảy giờ Việt Nam, có nghỉ ngắn mỗi ngày tuỳ sàn."
+   ]
+  ]
+ },
+ {
+  "slug": "gia-bac-hom-nay",
+  "ma": "OANDA:XAGUSD",
+  "nhom": "Giá trực tiếp",
+  "tieu_de": "Giá bạc hôm nay – biểu đồ XAGUSD trực tiếp",
+  "mo_ta": "Giá bạc thế giới XAGUSD trực tiếp theo USD/ounce, biểu đồ theo giờ Việt Nam, giải thích vì sao bạc biến động mạnh hơn vàng.",
+  "h1": "Giá bạc hôm nay (XAGUSD)",
+  "muc": [
+   [
+    "XAGUSD là gì",
+    [
+     "XAG là mã quốc tế của bạc. XAGUSD là giá 1 ounce bạc tính bằng USD. Biểu đồ trên cập nhật liên tục trong giờ giao dịch."
+    ]
+   ],
+   [
+    "Vì sao bạc chạy mạnh hơn vàng",
+    [
+     "Thị trường bạc nhỏ hơn vàng nhiều, và bạc vừa là kim loại quý vừa là nguyên liệu công nghiệp (pin mặt trời, điện tử). Vì vậy khi có tin lớn, bạc thường tăng hoặc giảm theo phần trăm mạnh hơn vàng. Ví dụ sáng 4/12/2026, vàng giảm khoảng 2,7 % thì bạc giảm khoảng 6 %."
+    ]
+   ],
+   [
+    "Bạc và vàng đi cùng nhau",
+    [
+     "Bạc thường đi cùng hướng với vàng vì cùng chịu ảnh hưởng của đồng USD và lãi suất. Nhiều người theo dõi tỷ lệ vàng/bạc (giá vàng chia giá bạc) để so sánh hai kim loại."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "Giá bạc tính theo đơn vị nào?",
+    "Giá bạc thế giới tính bằng USD cho 1 ounce (khoảng 31,1 gam)."
+   ]
+  ]
+ },
+ {
+  "slug": "chi-so-dxy-la-gi",
+  "ma": "TVC:DXY",
+  "nhom": "Giá trực tiếp",
+  "tieu_de": "Chỉ số DXY là gì? Vì sao DXY tăng thì vàng hay giảm",
+  "mo_ta": "DXY đo sức mạnh đồng USD so với 6 đồng tiền lớn. Biểu đồ DXY trực tiếp và giải thích mối quan hệ ngược chiều giữa DXY và giá vàng.",
+  "h1": "Chỉ số DXY là gì?",
+  "muc": [
+   [
+    "DXY đo cái gì",
+    [
+     "DXY (US Dollar Index) đo giá trị đồng USD so với một rổ 6 đồng tiền: euro (chiếm khoảng 57,6 %), yên Nhật (13,6 %), bảng Anh (11,9 %), đô la Canada (9,1 %), krona Thuỵ Điển (4,2 %) và franc Thuỵ Sĩ (3,6 %). Mốc gốc là 100 điểm từ tháng 3/1973.",
+     "DXY trên 100 nghĩa là USD mạnh hơn so với mốc gốc; DXY tăng nghĩa là USD đang mạnh lên."
+    ]
+   ],
+   [
+    "Vì sao DXY tăng thì vàng hay giảm",
+    [
+     "Vàng được định giá bằng USD. Khi USD mạnh lên, người cầm đồng tiền khác phải bỏ ra nhiều tiền hơn để mua cùng lượng vàng, nên nhu cầu giảm và giá vàng thường đi xuống. Ngược lại, USD yếu thường hỗ trợ vàng.",
+     "Mối quan hệ này không đúng 100 % mọi lúc: có giai đoạn cả USD và vàng cùng tăng khi thị trường lo sợ."
+    ]
+   ],
+   [
+    "Cái gì làm DXY chạy",
+    [
+     "Lãi suất của Fed so với các ngân hàng trung ương khác, số liệu kinh tế Mỹ (NFP, CPI), và đặc biệt là tỷ giá EUR/USD vì euro chiếm hơn một nửa rổ."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "DXY tăng có phải vàng chắc chắn giảm?",
+    "Không chắc chắn. Hai thứ thường đi ngược nhau nhưng có lúc cùng tăng, nên chỉ dùng DXY làm một yếu tố tham khảo."
+   ]
+  ]
+ },
+ {
+  "slug": "gia-dau-hom-nay",
+  "ma": "TVC:USOIL",
+  "nhom": "Giá trực tiếp",
+  "tieu_de": "Giá dầu hôm nay – biểu đồ dầu WTI trực tiếp",
+  "mo_ta": "Giá dầu thô WTI trực tiếp theo USD/thùng, phân biệt dầu WTI và Brent, các tin làm giá dầu biến động.",
+  "h1": "Giá dầu hôm nay (WTI)",
+  "muc": [
+   [
+    "WTI và Brent khác nhau thế nào",
+    [
+     "WTI là dầu thô chuẩn của Mỹ, Brent là dầu chuẩn khai thác ở Biển Bắc, dùng làm giá tham chiếu cho phần lớn thế giới. Hai loại thường đi cùng hướng, Brent hay cao hơn WTI vài USD mỗi thùng."
+    ]
+   ],
+   [
+    "Tin nào làm giá dầu chạy",
+    [
+     "Quyết định sản lượng của nhóm OPEC+, số liệu tồn kho dầu Mỹ hằng tuần, căng thẳng ở Trung Đông, tình hình kinh tế Trung Quốc và Mỹ, và số giàn khoan dầu Baker Hughes công bố rạng sáng thứ Bảy giờ Việt Nam."
+    ]
+   ],
+   [
+    "Dầu liên quan gì tới vàng",
+    [
+     "Giá dầu tăng mạnh có thể đẩy lạm phát lên, ảnh hưởng tới kế hoạch lãi suất của Fed, từ đó ảnh hưởng gián tiếp tới đồng USD và vàng."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "Giá dầu trên biểu đồ là loại nào?",
+    "Biểu đồ trên là dầu thô WTI, tính bằng USD cho mỗi thùng."
+   ]
+  ]
+ },
+ {
+  "slug": "ty-gia-eurusd",
+  "ma": "FX:EURUSD",
+  "nhom": "Giá trực tiếp",
+  "tieu_de": "Tỷ giá EUR/USD hôm nay – biểu đồ trực tiếp",
+  "mo_ta": "Tỷ giá EUR/USD trực tiếp, cặp tiền giao dịch nhiều nhất thế giới. Giải thích cách đọc tỷ giá và tin ảnh hưởng.",
+  "h1": "Tỷ giá EUR/USD hôm nay",
+  "muc": [
+   [
+    "Đọc tỷ giá EUR/USD",
+    [
+     "EUR/USD = 1,05 nghĩa là 1 euro đổi được 1,05 USD. Tỷ giá tăng là euro mạnh lên so với USD, tỷ giá giảm là USD mạnh lên."
+    ]
+   ],
+   [
+    "Vì sao EUR/USD quan trọng",
+    [
+     "Đây là cặp tiền giao dịch nhiều nhất thế giới. Euro chiếm hơn một nửa rổ tính chỉ số DXY, nên EUR/USD giảm thường đi cùng DXY tăng, và ngược lại."
+    ]
+   ],
+   [
+    "Tin ảnh hưởng EUR/USD",
+    [
+     "Quyết định lãi suất của Ngân hàng Trung ương châu Âu (ECB) và Fed, lạm phát và tăng trưởng khu vực đồng euro, số liệu việc làm và lạm phát của Mỹ."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "EUR/USD tăng thì vàng thế nào?",
+    "EUR/USD tăng thường đi cùng USD yếu đi, điều này hay hỗ trợ giá vàng, nhưng không phải lúc nào cũng vậy."
+   ]
+  ]
+ },
+ {
+  "slug": "nfp-la-gi",
+  "ma": "",
+  "nhom": "Tin kinh tế",
+  "tieu_de": "NFP là gì? Mấy giờ công bố (giờ Việt Nam) và ảnh hưởng tới giá vàng",
+  "mo_ta": "NFP là bảng lương phi nông nghiệp Mỹ, công bố thường vào thứ Sáu đầu tháng lúc 19:30 hoặc 20:30 giờ Việt Nam. Vì sao NFP làm vàng chạy mạnh.",
+  "h1": "NFP là gì?",
+  "muc": [
+   [
+    "NFP là gì",
+    [
+     "NFP (Non-Farm Payrolls) là số việc làm mới trong khu vực phi nông nghiệp của Mỹ trong tháng trước, nằm trong báo cáo việc làm của Cục Thống kê Lao động Mỹ (BLS). Cùng báo cáo còn có tỷ lệ thất nghiệp và thu nhập bình quân theo giờ."
+    ]
+   ],
+   [
+    "Mấy giờ công bố",
+    [
+     "NFP thường được công bố vào thứ Sáu đầu tiên của tháng, lúc 8:30 sáng giờ New York. Đổi sang giờ Việt Nam: khoảng 20:30 vào mùa đông (từ đầu tháng 11 đến giữa tháng 3) và 19:30 vào mùa hè, vì Mỹ đổi giờ. Có tháng lịch bị dời, nên hãy xem trang Lịch kinh tế."
+    ]
+   ],
+   [
+    "Vì sao vàng chạy mạnh lúc NFP",
+    [
+     "NFP cho biết kinh tế Mỹ mạnh hay yếu. Việc làm và tiền lương tăng mạnh hơn dự báo làm thị trường nghĩ Fed sẽ giữ lãi suất cao hoặc tăng thêm, USD thường mạnh lên và vàng chịu áp lực. Số liệu yếu hơn dự báo thường cho tác động ngược lại.",
+     "Trong vài phút quanh giờ công bố, giá vàng có thể chạy hàng chục USD, spread giãn rộng. Nhiều người chọn đứng ngoài hoặc giảm khối lượng lệnh."
+    ]
+   ],
+   [
+    "Đọc NFP thế nào",
+    [
+     "Điều quan trọng là chênh lệch giữa số thực tế và dự báo, chứ không chỉ con số tuyệt đối. Hãy xem cả tỷ lệ thất nghiệp, tiền lương theo giờ và việc kỳ trước có bị điều chỉnh không."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "NFP công bố lúc mấy giờ Việt Nam?",
+    "Thường 20:30 vào mùa đông và 19:30 vào mùa hè, thứ Sáu đầu tiên của tháng."
+   ],
+   [
+    "NFP tốt thì vàng tăng hay giảm?",
+    "Thường giảm vì USD mạnh lên, nhưng thị trường còn phụ thuộc kỳ vọng và các số liệu đi kèm."
+   ]
+  ]
+ },
+ {
+  "slug": "cpi-my-la-gi",
+  "ma": "",
+  "nhom": "Tin kinh tế",
+  "tieu_de": "CPI Mỹ là gì? Lịch công bố và vì sao lạm phát làm vàng biến động",
+  "mo_ta": "CPI là chỉ số giá tiêu dùng Mỹ, thước đo lạm phát quan trọng nhất. Giờ công bố theo giờ Việt Nam, CPI lõi là gì, ảnh hưởng tới Fed và vàng.",
+  "h1": "CPI Mỹ là gì?",
+  "muc": [
+   [
+    "CPI là gì",
+    [
+     "CPI (Consumer Price Index) đo mức thay đổi giá của một rổ hàng hoá và dịch vụ người tiêu dùng Mỹ hay mua. CPI tăng nhanh nghĩa là lạm phát cao.",
+     "CPI lõi (Core CPI) bỏ đi giá thực phẩm và năng lượng vốn biến động mạnh, nên phản ánh xu hướng lạm phát rõ hơn."
+    ]
+   ],
+   [
+    "Mấy giờ công bố",
+    [
+     "CPI do Cục Thống kê Lao động Mỹ công bố hằng tháng, thường khoảng giữa tháng, lúc 8:30 sáng giờ New York: tức khoảng 20:30 giờ Việt Nam vào mùa đông và 19:30 vào mùa hè."
+    ]
+   ],
+   [
+    "CPI ảnh hưởng vàng thế nào",
+    [
+     "Fed muốn đưa lạm phát về quanh mục tiêu 2 %. CPI cao hơn dự báo làm thị trường lo Fed giữ lãi suất cao hoặc tăng thêm, USD thường mạnh lên và vàng chịu áp lực trong ngắn hạn. CPI thấp hơn dự báo thường cho tác động ngược lại.",
+     "Về dài hạn, nhiều người vẫn mua vàng để giữ giá trị khi lạm phát cao, nên phản ứng của vàng với CPI không phải lúc nào cũng một chiều."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "CPI và CPI lõi khác gì nhau?",
+    "CPI lõi bỏ giá thực phẩm và năng lượng, nên ít nhiễu hơn và được Fed theo dõi sát."
+   ]
+  ]
+ },
+ {
+  "slug": "lich-hop-fed",
+  "ma": "",
+  "nhom": "Tin kinh tế",
+  "tieu_de": "Lịch họp Fed và giờ công bố lãi suất theo giờ Việt Nam",
+  "mo_ta": "Fed họp 8 lần mỗi năm để quyết định lãi suất. Giờ công bố theo giờ Việt Nam, cách đọc quyết định và họp báo, ảnh hưởng tới vàng và USD.",
+  "h1": "Lịch họp Fed và giờ công bố lãi suất",
+  "muc": [
+   [
+    "Fed họp khi nào",
+    [
+     "Ủy ban Thị trường Mở Liên bang (FOMC) của Fed họp 8 lần mỗi năm, mỗi lần 2 ngày, để quyết định lãi suất điều hành của Mỹ. Lịch họp chính thức đăng trên trang federalreserve.gov. Cuộc họp tới dự kiến công bố quyết định ngày 9/12/2026 (giờ Mỹ)."
+    ]
+   ],
+   [
+    "Mấy giờ công bố",
+    [
+     "Quyết định lãi suất được công bố lúc 14:00 giờ New York ngày họp thứ hai, tức khoảng 2:00 sáng hôm sau giờ Việt Nam vào mùa đông và 1:00 sáng vào mùa hè. Chủ tịch Fed họp báo khoảng 30 phút sau đó."
+    ]
+   ],
+   [
+    "Đọc quyết định của Fed",
+    [
+     "Ngoài việc tăng, giảm hay giữ lãi suất, thị trường xem kỹ lời văn của thông cáo, câu trả lời trong họp báo, và bốn lần mỗi năm (tháng 3, 6, 9, 12) có thêm bảng dự báo lãi suất của các thành viên (biểu đồ chấm).",
+     "Lãi suất cao hơn dự kiến thường làm USD mạnh lên và gây áp lực lên vàng; tín hiệu nới lỏng thường hỗ trợ vàng."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "Fed công bố lãi suất lúc mấy giờ Việt Nam?",
+    "Khoảng 2:00 sáng (mùa đông) hoặc 1:00 sáng (mùa hè) giờ Việt Nam, sau ngày họp thứ hai."
+   ],
+   [
+    "Một năm Fed họp mấy lần?",
+    "8 lần theo lịch, có thể họp bất thường khi cần."
+   ]
+  ]
+ },
+ {
+  "slug": "gio-giao-dich-vang",
+  "ma": "",
+  "nhom": "Vàng",
+  "tieu_de": "Giờ giao dịch vàng theo giờ Việt Nam: phiên Á, Âu, Mỹ",
+  "mo_ta": "Vàng giao dịch gần 24 giờ từ thứ Hai đến rạng sáng thứ Bảy. Giờ mở cửa các phiên Á, Âu, Mỹ theo giờ Việt Nam và phiên nào biến động mạnh nhất.",
+  "h1": "Giờ giao dịch vàng theo giờ Việt Nam",
+  "muc": [
+   [
+    "Vàng giao dịch mấy giờ",
+    [
+     "Vàng (XAUUSD) giao dịch gần như liên tục từ sáng thứ Hai đến rạng sáng thứ Bảy giờ Việt Nam, mỗi ngày có một khoảng nghỉ ngắn khoảng 1 giờ tuỳ sàn. Giờ chính xác xem trong thông số của từng sàn."
+    ]
+   ],
+   [
+    "Ba phiên chính (giờ Việt Nam, gần đúng)",
+    [
+     "Phiên Á: khoảng 6:00 – 15:00, thường đi chậm và ít biến động.",
+     "Phiên Âu: khoảng 14:00 – 23:00 (mùa hè) hoặc 15:00 – 24:00 (mùa đông), giá bắt đầu chạy mạnh hơn.",
+     "Phiên Mỹ: khoảng 19:30 – 4:00 (mùa hè) hoặc 20:30 – 5:00 (mùa đông). Đây là phiên sôi động nhất, nhiều tin lớn của Mỹ (NFP, CPI) ra đầu phiên."
+    ]
+   ],
+   [
+    "Lúc nào vàng chạy mạnh nhất",
+    [
+     "Khoảng thời gian phiên Âu và phiên Mỹ chồng nhau, cùng các giờ công bố tin lớn. Xem trước các tin trong ngày ở trang Lịch kinh tế để tránh bị bất ngờ."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "Thứ Bảy, Chủ Nhật có giao dịch vàng không?",
+    "Không. Thị trường đóng từ rạng sáng thứ Bảy đến sáng thứ Hai giờ Việt Nam."
+   ]
+  ]
+ },
+ {
+  "slug": "1-lot-vang-bao-nhieu-tien",
+  "ma": "OANDA:XAUUSD",
+  "nhom": "Vàng",
+  "tieu_de": "1 lot vàng bao nhiêu tiền? Giá chạy 1 giá lãi lỗ bao nhiêu",
+  "mo_ta": "1 lot vàng XAUUSD là 100 ounce. Giá vàng chạy 1$ thì 1 lot lãi lỗ 100$, 0,1 lot 10$, 0,01 lot 1$. Cách tính nhanh giá trị lệnh, pip và giá vàng cho người mới.",
+  "h1": "1 lot vàng bao nhiêu tiền? Cách tính lãi lỗ theo lot",
+  "muc": [
+   [
+    "1 lot vàng là bao nhiêu ounce",
+    [
+     "Trên đa số sàn forex/CFD, 1 lot vàng (XAUUSD) tiêu chuẩn là 100 ounce (oz) vàng. 0,1 lot là 10 oz, 0,01 lot (lot nhỏ nhất thường gặp) là 1 oz.",
+     "Một vài sàn dùng hợp đồng khác (ví dụ 1 lot = 10 oz trên một số loại tài khoản), nên trước khi vào lệnh hãy mở phần đặc tả hợp đồng (Contract specification) của mã XAUUSD trên sàn bạn dùng."
+    ]
+   ],
+   [
+    "Giá vàng chạy 1 giá thì lãi lỗ bao nhiêu",
+    [
+     "Người Việt hay gọi giá vàng tăng/giảm 1$ là chạy '1 giá'. Với hợp đồng 100 oz: 1 lot chạy 1 giá = 100$; 0,1 lot = 10$; 0,01 lot = 1$.",
+     "Ví dụ minh hoạ: mua 0,1 lot ở 3.600,00 và đóng ở 3.612,50, giá chạy 12,5 giá nên lãi 12,5 × 10$ = 125$ (chưa trừ spread, phí qua đêm, hoa hồng). Nếu giá đi ngược 12,5 giá thì lỗ đúng bấy nhiêu."
+    ]
+   ],
+   [
+    "Pip vàng là gì",
+    [
+     "Phần lớn sàn và người giao dịch Việt quy ước 1 pip vàng = 0,1$ giá, tức 1 giá = 10 pip. Khi đó 1 pip của 1 lot = 10$, của 0,01 lot = 0,1$.",
+     "Một số nền tảng hiển thị 'point' = 0,01$ nên con số pip có thể khác; hãy quy về số đô giá chạy cho chắc chắn."
+    ]
+   ],
+   [
+    "Giá trị của cả lệnh là bao nhiêu",
+    [
+     "Giá trị hợp đồng = số oz × giá vàng. Ví dụ minh hoạ với giá 3.600$/oz: 1 lot = 100 × 3.600 = 360.000$; 0,01 lot = 3.600$. Bạn không cần có đủ số tiền này vì sàn chỉ giữ một phần gọi là ký quỹ (xem bài đòn bẩy và ký quỹ).",
+     "Muốn tính nhanh với giá thật, dùng Công cụ tính lãi lỗ và Máy tính giá trị pip ngay bên dưới."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "0,01 lot vàng giá chạy 10 giá thì lãi lỗ bao nhiêu?",
+    "Với hợp đồng 100 oz, 0,01 lot chạy 1 giá = 1$, nên 10 giá = 10$ (chưa tính phí)."
+   ],
+   [
+    "1 lot vàng cần bao nhiêu vốn?",
+    "Tuỳ đòn bẩy: ký quỹ = giá trị hợp đồng ÷ đòn bẩy. Ví dụ giá 3.600$, đòn bẩy 1:500 thì ký quỹ 1 lot khoảng 720$; nhưng nên có vốn lớn hơn nhiều để chịu được biến động."
+   ],
+   [
+    "Lệnh lỗ có được hoàn phí không?",
+    "Có. Hoàn phí tính theo số lot đã giao dịch, lệnh lãi hay lỗ đều được tính nếu tài khoản mở qua link hoàn phí."
+   ]
+  ],
+  "lien_ket": [
+   [
+    "/cong-cu/tinh-lai-lo/",
+    "Công cụ tính lãi lỗ lot vàng (kèm tiền hoàn phí)"
+   ],
+   [
+    "/cong-cu/may-tinh-pip/",
+    "Máy tính giá trị pip"
+   ],
+   [
+    "/gia-vang/",
+    "Giá vàng XAU/USD trực tiếp"
+   ]
+  ]
+ },
+ {
+  "slug": "don-bay-ky-quy-vang",
+  "ma": "",
+  "nhom": "Vàng",
+  "tieu_de": "Đòn bẩy và ký quỹ khi giao dịch vàng: 0,01 lot cần bao nhiêu vốn",
+  "mo_ta": "Đòn bẩy, ký quỹ (margin), mức ký quỹ và cháy tài khoản (stop out) là gì khi giao dịch vàng XAUUSD. Cách tính vốn cần có cho 0,01 lot, 0,1 lot, 1 lot.",
+  "h1": "Đòn bẩy và ký quỹ khi giao dịch vàng",
+  "muc": [
+   [
+    "Ký quỹ (margin) là gì",
+    [
+     "Ký quỹ là số tiền sàn tạm giữ trong tài khoản để bạn mở một lệnh. Công thức: Ký quỹ = (số lot × 100 oz × giá vàng) ÷ đòn bẩy.",
+     "Ví dụ minh hoạ với giá vàng 3.600$/oz: 0,01 lot có giá trị 3.600$; đòn bẩy 1:100 cần ký quỹ 36$, 1:500 cần 7,2$, 1:1000 cần 3,6$."
+    ]
+   ],
+   [
+    "Đòn bẩy cao có làm lãi nhiều hơn không",
+    [
+     "Không. Lãi lỗ chỉ phụ thuộc số lot và số giá vàng chạy (0,01 lot chạy 1 giá vẫn là 1$ dù đòn bẩy bao nhiêu). Đòn bẩy cao chỉ làm ký quỹ ít đi, khiến người mới dễ mở khối lượng quá lớn so với vốn.",
+     "Nhiều sàn tự giảm đòn bẩy cho vàng trước tin mạnh (NFP, CPI, Fed), cuối tuần, hoặc khi tài khoản lớn — hãy đọc điều kiện của sàn."
+    ]
+   ],
+   [
+    "Mức ký quỹ và cháy tài khoản",
+    [
+     "Mức ký quỹ (Margin level) = Vốn hiện tại (Equity) ÷ Ký quỹ đã dùng × 100%. Khi mức này xuống tới ngưỡng gọi ký quỹ (margin call) sàn sẽ cảnh báo; xuống tới ngưỡng dừng (stop out) sàn tự đóng lệnh lỗ nhất. Ngưỡng mỗi sàn khác nhau.",
+     "Cách tránh cháy tài khoản: tính trước khối lượng theo % rủi ro, luôn đặt dừng lỗ, không gồng lỗ qua tin mạnh."
+    ]
+   ],
+   [
+    "Nên có bao nhiêu vốn cho 0,01 lot vàng",
+    [
+     "Không có con số chung. Một cách nghĩ phổ biến: chỉ chấp nhận mất 1–2% tài khoản mỗi lệnh. Ví dụ dừng lỗ 10 giá với 0,01 lot là mất 10$; nếu mỗi lệnh chỉ chịu 1% thì tài khoản nên khoảng 1.000$.",
+     "Dùng công cụ Tính khối lượng lot theo rủi ro bên dưới để tự tính với vốn và dừng lỗ của bạn."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "Đòn bẩy 1:500 nghĩa là gì?",
+    "Bạn chỉ cần ký quỹ 1/500 giá trị hợp đồng để mở lệnh. Lãi lỗ vẫn tính trên toàn bộ giá trị hợp đồng nên rủi ro không giảm."
+   ],
+   [
+    "Vì sao lệnh bị sàn tự đóng?",
+    "Do mức ký quỹ xuống tới ngưỡng dừng (stop out) của sàn: vốn còn lại không đủ giữ các lệnh đang mở."
+   ]
+  ],
+  "lien_ket": [
+   [
+    "/cong-cu/tinh-ky-quy/",
+    "Công cụ tính ký quỹ theo đòn bẩy"
+   ],
+   [
+    "/cong-cu/tinh-khoi-luong-lot/",
+    "Tính khối lượng lot theo % rủi ro"
+   ],
+   [
+    "/1-lot-vang-bao-nhieu-tien/",
+    "1 lot vàng bao nhiêu tiền"
+   ]
+  ]
+ },
+ {
+  "slug": "chi-phi-giao-dich-vang",
+  "ma": "",
+  "nhom": "Vàng",
+  "tieu_de": "Chi phí giao dịch vàng: spread, phí qua đêm (swap), hoa hồng và cách giảm",
+  "mo_ta": "Giao dịch vàng XAUUSD tốn những phí gì: spread, hoa hồng, phí qua đêm (swap). Cách tính chi phí mỗi lot và cách nhận lại một phần phí bằng hoàn phí (backcom).",
+  "h1": "Chi phí giao dịch vàng: spread, swap, hoa hồng",
+  "muc": [
+   [
+    "Spread là gì",
+    [
+     "Spread là chênh lệch giữa giá bán (Bid) và giá mua (Ask). Mở lệnh là bạn trả ngay khoản chênh này. Với vàng, chi phí spread mỗi lot = spread (tính bằng $) × 100 oz.",
+     "Ví dụ minh hoạ: spread 0,20$ thì 1 lot tốn 20$, 0,01 lot tốn 0,2$. Spread thường giãn rộng lúc mở phiên đầu tuần, cuối ngày (giờ chuyển phiên), và quanh tin mạnh như NFP, CPI, Fed."
+    ]
+   ],
+   [
+    "Hoa hồng (commission)",
+    [
+     "Một số loại tài khoản (thường gọi Raw, Zero, ECN) có spread thấp nhưng thu thêm hoa hồng cố định mỗi lot. Để so sánh, hãy cộng spread trung bình + hoa hồng thành tổng chi phí mỗi lot."
+    ]
+   ],
+   [
+    "Phí qua đêm (swap)",
+    [
+     "Giữ lệnh qua giờ chốt ngày của sàn sẽ bị tính hoặc được cộng phí qua đêm (swap), tuỳ chiều mua/bán và lãi suất. Nhiều sàn tính swap gấp 3 vào một ngày giữa tuần để bù cuối tuần. Mức swap cụ thể xem trong đặc tả hợp đồng XAUUSD của sàn.",
+     "Một số sàn có tài khoản miễn swap với điều kiện riêng; hãy đọc kỹ điều khoản."
+    ]
+   ],
+   [
+    "Cách giảm chi phí",
+    [
+     "Tránh vào lệnh lúc spread giãn (đầu tuần, giờ chuyển phiên, sát giờ tin). Chọn loại tài khoản hợp với cách giao dịch: lướt sóng nhiều lệnh thì tổng chi phí mỗi lot quan trọng hơn.",
+     "Nhận hoàn phí (backcom): mở tài khoản qua link đối tác để được trả lại một phần phí theo mỗi lot đã giao dịch, lệnh lãi hay lỗ đều tính. Lưu ý: link có mức hoàn cao hơn thường đi kèm spread cao hơn, nên hãy so sánh tổng chi phí."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "Spread vàng bao nhiêu là thấp?",
+    "Không có con số cố định; spread thay đổi theo sàn, loại tài khoản và thời điểm. Hãy so sánh spread trung bình cùng giờ giữa các tài khoản, cộng cả hoa hồng nếu có."
+   ],
+   [
+    "Hoàn phí có làm giá giao dịch đắt hơn không?",
+    "Tuỳ loại tài khoản và link: mức hoàn cao hơn thường đi kèm spread cao hơn. Chọn mức phù hợp với khối lượng giao dịch của bạn."
+   ]
+  ],
+  "lien_ket": [
+   [
+    "/nha-moi-gioi/",
+    "Sàn có hoàn phí khi giao dịch vàng"
+   ],
+   [
+    "/cong-cu/tinh-lai-lo/",
+    "Tính lãi lỗ + tiền hoàn phí từng sàn"
+   ],
+   [
+    "https://backcomautomatic.com/backcom-la-gi/",
+    "Backcom là gì? (Backcom Automatic)"
+   ]
+  ]
+ }
+]

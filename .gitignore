@@ -1,0 +1,9 @@
+# KHÔNG đưa mã bí mật / đăng nhập lên kho
+ma_cloudflare.txt
+.wrangler/
+**/.wrangler/
+.env
+*.token
+__pycache__/
+# ảnh chụp giao diện để duyệt, không cần cho máy đám mây
+anh_goldstreetvn_*.jpg
