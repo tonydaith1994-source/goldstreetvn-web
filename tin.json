@@ -2,6 +2,48 @@
  "tin_nhanh": [
   {
    "ngay": "2026-12-04",
+   "gio": "22:37",
+   "nong": false,
+   "chu": "Cổ phiếu Oracle giảm 8,2 %, xuống mức thấp nhất hơn ba năm, quanh 98,69 USD."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "22:52",
+   "nong": false,
+   "chu": "Vàng giao ngay đảo chiều sang tăng, có lúc lên trên 3.740 USD/ounce, tăng hơn 100 USD kể từ khi số liệu NFP công bố."
+  },
+  {
+   "ngay": "2026-12-05",
+   "gio": "00:22",
+   "nong": false,
+   "chu": "Vàng giao ngay vượt 3.770 USD/ounce, tăng khoảng 1 % trong ngày."
+  },
+  {
+   "ngay": "2026-12-05",
+   "gio": "02:09",
+   "nong": false,
+   "chu": "Theo tin thị trường, OpenAI yêu cầu nhân viên lấy doanh thu làm mục tiêu cốt lõi trước khi niêm yết."
+  },
+  {
+   "ngay": "2026-12-05",
+   "gio": "03:22",
+   "nong": false,
+   "chu": "Tổng thống Mỹ Trump nói Mỹ phải giảm lãi suất."
+  },
+  {
+   "ngay": "2026-12-05",
+   "gio": "03:26",
+   "nong": true,
+   "chu": "Phố Wall giảm sâu: Dow Jones giảm 1 %, S&P 500 giảm 1,8 %, Nasdaq giảm 2,8 %."
+  },
+  {
+   "ngay": "2026-12-05",
+   "gio": "04:48",
+   "nong": true,
+   "chu": "NVIDIA xác nhận hoãn nộp báo cáo 10-Q, theo nguồn tin thị trường."
+  },
+  {
+   "ngay": "2026-12-04",
    "gio": "22:34",
    "nong": false,
    "chu": "Cổ phiếu điện toán đám mây giảm mạnh vì lo ngại doanh thu OpenAI: Nebius giảm khoảng 9,8 %, Cerebras 9,7 %, CoreWeave 9,1 %, Oracle 5,8 %."
@@ -323,98 +365,7 @@
   }
  ],
  "lich": {
-  "ngay": "2026-12-04",
-  "muc": [
-   {
-    "gio": "14:45",
-    "nuoc": "EUR",
-    "co": "🇫🇷",
-    "su_kien": "Sản lượng công nghiệp Pháp tháng 10 (so tháng trước)",
-    "sao": 1,
-    "truoc": "0,5 %",
-    "du_bao": "",
-    "thuc_te": "2,2 %"
-   },
-   {
-    "gio": "17:00",
-    "nuoc": "EUR",
-    "co": "🇪🇺",
-    "su_kien": "Doanh số bán lẻ Eurozone tháng 10 (so tháng trước)",
-    "sao": 2,
-    "truoc": "-0,7 %",
-    "du_bao": "0,4 %",
-    "thuc_te": "0,4 %"
-   },
-   {
-    "gio": "20:30",
-    "nuoc": "USD",
-    "co": "🇺🇸",
-    "su_kien": "Bảng lương phi nông nghiệp (NFP) tháng 11",
-    "sao": 3,
-    "truoc": "165K",
-    "du_bao": "90K",
-    "thuc_te": "-6K"
-   },
-   {
-    "gio": "20:30",
-    "nuoc": "USD",
-    "co": "🇺🇸",
-    "su_kien": "Tỷ lệ thất nghiệp tháng 11",
-    "sao": 3,
-    "truoc": "4,1 %",
-    "du_bao": "4,1 %",
-    "thuc_te": ""
-   },
-   {
-    "gio": "20:30",
-    "nuoc": "USD",
-    "co": "🇺🇸",
-    "su_kien": "Thu nhập bình quân theo giờ tháng 11 (so tháng trước)",
-    "sao": 3,
-    "truoc": "0,4 %",
-    "du_bao": "0,3 %",
-    "thuc_te": ""
-   },
-   {
-    "gio": "20:30",
-    "nuoc": "CAD",
-    "co": "🇨🇦",
-    "su_kien": "Thay đổi việc làm Canada tháng 11",
-    "sao": 2,
-    "truoc": "",
-    "du_bao": "",
-    "thuc_te": ""
-   },
-   {
-    "gio": "22:00",
-    "nuoc": "USD",
-    "co": "🇺🇸",
-    "su_kien": "Niềm tin tiêu dùng Michigan tháng 12 (sơ bộ)",
-    "sao": 2,
-    "truoc": "51,5",
-    "du_bao": "53",
-    "thuc_te": "55,7"
-   },
-   {
-    "gio": "22:00",
-    "nuoc": "USD",
-    "co": "🇺🇸",
-    "su_kien": "Kỳ vọng lạm phát 1 năm Michigan tháng 12 (sơ bộ)",
-    "sao": 2,
-    "truoc": "",
-    "du_bao": "",
-    "thuc_te": ""
-   },
-   {
-    "gio": "01:00",
-    "nuoc": "USD",
-    "co": "🇺🇸",
-    "su_kien": "Số giàn khoan dầu Baker Hughes (rạng sáng 5/12)",
-    "sao": 1,
-    "truoc": "",
-    "du_bao": "",
-    "thuc_te": ""
-   }
-  ]
+  "ngay": "2026-12-05",
+  "muc": []
  }
 }
