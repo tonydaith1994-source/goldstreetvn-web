@@ -1,8 +1,12 @@
-# Cập nhật tin GoldStreetVN (goldstreetvn.com) — việc máy tự làm 2 GIỜ MỘT LẦN 6h–22h
+# Cập nhật tin GoldStreetVN (goldstreetvn.com) — 2 GIỜ MỘT LẦN 6h–22h giờ VN, CHẠY TRÊN ĐÁM MÂY
 
-Thư mục: `E:\CLAUDE-DATA\du_an\bd-web-tin-tuc\`. Dữ liệu web = `tin.json`; dựng + đưa lên = `dua_len.ps1`.
+Chạy ở đâu: lịch đám mây Claude "Cập nhật tin GoldStreetVN" (claude.ai/code/routines), máy anh Bảo Đại tắt vẫn chạy.
+Mã nguồn: kho GitHub RIÊNG TƯ `tonydaith1994-source/goldstreetvn-web` (nhánh `main`). Máy cục bộ: `E:\CLAUDE-DATA\du_an\bd-web-tin-tuc\` là bản sao của kho.
+Dữ liệu web = `tin.json`; dựng + đưa lên = `dua_len.sh` (đám mây) / `dua_len.ps1` (máy cục bộ).
+Mã Cloudflare (quyền chỉ sửa Workers) = biến `CLOUDFLARE_API_TOKEN` của môi trường đám mây — KHÔNG ghi vào kho, KHÔNG in ra.
 
-## Các bước
+## Các bước (mỗi lần chạy)
+0. Giờ VN: `TZ=Asia/Ho_Chi_Minh date '+%Y-%m-%d %H:%M'` (máy đám mây chạy giờ UTC). `git pull` cho chắc bản mới nhất.
 1. Đọc nguồn (bản web, không cần đăng nhập): `https://t.me/s/tintucvnws` (+ `?before=<id>` nếu cần tin cũ hơn trong ngày).
    Chỉ lấy tin TỪ lần cập nhật trước (xem giờ tin mới nhất trong `tin.json`).
 2. Thêm vào `tin_nhanh` 5–15 tin ngắn (1–2 câu, giờ VN `HH:MM`, `ngay` ISO, `nong: true` cho tin giá vàng/USD biến động mạnh hoặc tin Fed/NFP/CPI).
@@ -10,15 +14,20 @@ Thư mục: `E:\CLAUDE-DATA\du_an\bd-web-tin-tuc\`. Dữ liệu web = `tin.json`
 3. Viết 2–3 bài mới vào `bai` cho các tin lớn nhất (slug không dấu, gạch ngang, có ngày; 4–6 đoạn; giải thích "vì sao quan trọng với vàng/USD"; `nguon` ghi rõ nguồn gốc nếu tin có nêu, luôn kèm "VNwallstreet (t.me/tintucvnws)"). Gắn `"tin": "<slug>"` vào tin nhanh tương ứng.
 4. Lần chạy 6h: thay `lich` bằng lịch kinh tế của ngày (giờ VN, trước đó / dự báo; `sao` 1–3). Các lần sau: điền `thuc_te` cho mục đã công bố. Không có tin mới đáng kể ⇒ không đưa lên, chỉ ghi nhật ký.
 5. Giữ gọn: `tin_nhanh` tối đa 80 tin mới nhất. Bài cũ GIỮ NGUYÊN (để Google lập chỉ mục), không xoá.
-6. Chạy `powershell -ExecutionPolicy Bypass -File "E:\CLAUDE-DATA\du_an\bd-web-tin-tuc\dua_len.ps1"` → phải in `KIEM: 200`.
-7. Mở `https://goldstreetvn.com/` kiểm tin mới đã hiện.
+6. Đám mây: `bash dua_len.sh` → phải in `KIEM: 200`. (Máy cục bộ: `powershell -ExecutionPolicy Bypass -File dua_len.ps1`.)
+7. Mở `https://www.goldstreetvn.com/` kiểm tin mới đã hiện.
+8. Ghi 1 dòng vào `nhat_ky.txt` (giờ VN · số tin nhanh · số bài · KIEM), rồi `git add tin.json nhat_ky.txt _len && git commit -m "Tin <giờ VN>" && git push origin HEAD:main`.
+   Đẩy bị từ chối vì kho có bản mới ⇒ `git pull --rebase` rồi đẩy lại (1 lần).
+
+## Sửa trên máy cục bộ (bài kiến thức mới, sửa giao diện, sửa mã…)
+- TRƯỚC khi sửa: `git pull` trong `E:\CLAUDE-DATA\du_an\bd-web-tin-tuc` (lấy tin đám mây vừa viết, tránh ghi đè).
+- SAU khi sửa: `git add -A && git commit -m "…" && git push` NGAY, rồi mới (nếu cần) đưa lên web. Không đẩy ⇒ lần chạy đám mây sau sẽ dựng lại web từ bản cũ trên kho, mất phần sửa.
+- Git: `C:\Program Files\Git\cmd\git.exe`; đăng nhập GitHub đã lưu trên máy (anh dặn 4/12: đăng nhập 1 lần, KHÔNG đăng xuất).
 
 ## Luật cứng
 - VIẾT LẠI bằng lời mình, KHÔNG chép nguyên câu của kênh khác; chỉ dùng số liệu có trong nguồn, không bịa số, không đoán giá.
 - Không khuyên mua/bán, không "chắc chắn tăng/giảm", không xưng tư vấn tài chính. Nhận định chỉ dạng "cần theo dõi".
-- Không đụng `_len/hoan-phi/` và số hoàn phí. Không nhập mật khẩu ở đâu cả.
+- KHÔNG đổi giao diện (bố cục Investing màu tối anh đã duyệt). Không đụng `_len/hoan-phi/`, số hoàn phí, `_len/google2258ac6070f797d9.html`.
+- Không đụng backcomdasan.com / backcomautomatic.com. Không nhập mật khẩu ở đâu cả. Không chạy wrangler login/logout.
 - Tin chỉ là quảng cáo / kêu gọi nạp tiền / tin không liên quan tài chính ⇒ bỏ.
-- Nguồn lỗi / không đọc được ⇒ không đưa lên, dừng, ghi lý do vào `nhat_ky.txt`.
-- Mỗi lần chạy ghi 1 dòng vào `nhat_ky.txt`: giờ · số tin nhanh · số bài · kết quả KIEM.
-
-
+- Nguồn lỗi / đưa lên lỗi ⇒ không thử mò, ghi lý do vào `nhat_ky.txt`, vẫn commit + push nhật ký, kết thúc bằng 1 câu tiếng Việt báo lỗi gì.
