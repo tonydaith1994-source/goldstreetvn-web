@@ -2,8 +2,8 @@
 
 Chạy ở đâu: lịch đám mây Claude "Cập nhật tin GoldStreetVN" (claude.ai/code/routines), máy anh Bảo Đại tắt vẫn chạy.
 Mã nguồn: kho GitHub RIÊNG TƯ `tonydaith1994-source/goldstreetvn-web` (nhánh `main`). Máy cục bộ: `E:\CLAUDE-DATA\du_an\bd-web-tin-tuc\` là bản sao của kho.
-Dữ liệu web = `tin.json`; dựng + đưa lên = `dua_len.sh` (đám mây) / `dua_len.ps1` (máy cục bộ).
-Mã Cloudflare (quyền chỉ sửa Workers) = biến `CLOUDFLARE_API_TOKEN` của môi trường đám mây — KHÔNG ghi vào kho, KHÔNG in ra.
+Dữ liệu web = `tin.json`; dựng + đẩy lên kho = `dua_len.sh` (đám mây) / `dua_len.ps1` (máy cục bộ).
+Đưa lên web: Cloudflare Workers Builds nối với kho (thư mục `/_len`, `npx wrangler deploy`) — đẩy lên nhánh `main` là web tự cập nhật sau ~1–2 phút. KHÔNG cần mã Cloudflare.
 
 ## Các bước (mỗi lần chạy)
 0. Giờ VN: `TZ=Asia/Ho_Chi_Minh date '+%Y-%m-%d %H:%M'` (máy đám mây chạy giờ UTC). `git pull` cho chắc bản mới nhất.
@@ -14,10 +14,9 @@ Mã Cloudflare (quyền chỉ sửa Workers) = biến `CLOUDFLARE_API_TOKEN` c�
 3. Viết 2–3 bài mới vào `bai` cho các tin lớn nhất (slug không dấu, gạch ngang, có ngày; 4–6 đoạn; giải thích "vì sao quan trọng với vàng/USD"; `nguon` ghi rõ nguồn gốc nếu tin có nêu, luôn kèm "VNwallstreet (t.me/tintucvnws)"). Gắn `"tin": "<slug>"` vào tin nhanh tương ứng.
 4. Lần chạy 6h: thay `lich` bằng lịch kinh tế của ngày (giờ VN, trước đó / dự báo; `sao` 1–3). Các lần sau: điền `thuc_te` cho mục đã công bố. Không có tin mới đáng kể ⇒ không đưa lên, chỉ ghi nhật ký.
 5. Giữ gọn: `tin_nhanh` tối đa 80 tin mới nhất. Bài cũ GIỮ NGUYÊN (để Google lập chỉ mục), không xoá.
-6. Đám mây: `bash dua_len.sh` → phải in `KIEM: 200`. (Máy cục bộ: `powershell -ExecutionPolicy Bypass -File dua_len.ps1`.)
-7. Mở `https://www.goldstreetvn.com/` kiểm tin mới đã hiện.
-8. Ghi 1 dòng vào `nhat_ky.txt` (giờ VN · số tin nhanh · số bài · KIEM), rồi `git add tin.json nhat_ky.txt _len && git commit -m "Tin <giờ VN>" && git push origin HEAD:main`.
-   Đẩy bị từ chối vì kho có bản mới ⇒ `git pull --rebase` rồi đẩy lại (1 lần).
+6. Ghi 1 dòng vào `nhat_ky.txt` (giờ VN · số tin nhanh · số bài), rồi đám mây: `bash dua_len.sh "Tin <giờ VN>"` (dựng `_len`, commit, đẩy `main`, chờ 2 phút) → phải in `KIEM: 200`.
+   (Máy cục bộ: `powershell -ExecutionPolicy Bypass -File dua_len.ps1`.)
+7. `curl -s https://www.goldstreetvn.com/ | grep` một tiêu đề tin mới ⇒ phải thấy (chưa thấy thì chờ thêm 1 phút, kiểm lại 1 lần).
 
 ## Sửa trên máy cục bộ (bài kiến thức mới, sửa giao diện, sửa mã…)
 - TRƯỚC khi sửa: `git pull` trong `E:\CLAUDE-DATA\du_an\bd-web-tin-tuc` (lấy tin đám mây vừa viết, tránh ghi đè).

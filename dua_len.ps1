@@ -1,16 +1,15 @@
-﻿# Đưa web VNGoldstreet (goldstreetvn.com) lên Cloudflare bằng mã riêng anh Bảo Đại tạo (chỉ quyền sửa Workers).
-# Mã nằm trong ma_cloudflare.txt cạnh file này (anh tự dán, KHÔNG nằm trong _len nên không bị đưa lên web).
+﻿# Đưa web GoldStreetVN (goldstreetvn.com) lên từ MÁY CỤC BỘ.
+# Cách đưa lên (từ 4/12/2026): dựng _len rồi đẩy lên kho GitHub riêng tư tonydaith1994-source/goldstreetvn-web (nhánh main);
+# Cloudflare Workers Builds tự triển khai từ kho. Đăng nhập GitHub đã lưu trên máy (KHÔNG đăng xuất).
 $ErrorActionPreference = "Stop"
-$ma = Join-Path $PSScriptRoot "ma_cloudflare.txt"
-# Không có mã ⇒ dùng đăng nhập wrangler đã lưu (anh bấm Allow 1 lần ngày 4/12/2026, KHÔNG logout).
-$t = ""; if (Test-Path $ma) { $t = "$(Get-Content $ma -Raw)".Trim() }
-if ($t.Length -ge 20) { $env:CLOUDFLARE_API_TOKEN = $t }
-$env:CLOUDFLARE_ACCOUNT_ID = "bcb6e5e141cd2e9d1c5b95775010f29c"
+$git = "C:\Program Files\Git\cmd\git.exe"
+Set-Location $PSScriptRoot
+& $git pull -q --rebase origin main
 python (Join-Path $PSScriptRoot "tao_web.py")
 if ($LASTEXITCODE -ne 0) { throw "tao_web.py lỗi" }
-Push-Location "E:\CLAUDE-DATA\du_an\bd-web-tin-tuc\_len"
-try { npx wrangler deploy; if ($LASTEXITCODE -ne 0) { throw "deploy lỗi" } } finally { Pop-Location; Remove-Item Env:CLOUDFLARE_API_TOKEN -ErrorAction SilentlyContinue }
+& $git add -A
+& $git diff --cached --quiet
+if ($LASTEXITCODE -ne 0) { & $git commit -q -m "Sua tu may cuc bo $(Get-Date -Format 'dd/MM HH:mm')"; & $git push -q origin main; if ($LASTEXITCODE -ne 0) { throw "đẩy lên GitHub lỗi" } }
+"Chờ Cloudflare dựng web (~2 phút)..."; Start-Sleep 120
 $r = Invoke-WebRequest "https://www.goldstreetvn.com/?v=$(Get-Random)" -UseBasicParsing
 "KIEM: $($r.StatusCode)"
-
-

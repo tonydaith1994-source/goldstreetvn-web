@@ -1,12 +1,16 @@
 #!/usr/bin/env bash
-# Đưa web GoldStreetVN lên Cloudflare — bản chạy TRÊN ĐÁM MÂY (Linux).
-# Mã Cloudflare lấy từ biến môi trường CLOUDFLARE_API_TOKEN (cất trong môi trường đám mây Claude, KHÔNG ghi vào kho).
+# Đưa web GoldStreetVN lên — bản chạy TRÊN ĐÁM MÂY (Linux).
+# Cách đưa lên: dựng _len rồi đẩy lên kho GitHub (nhánh main); Cloudflare Workers Builds tự triển khai từ kho
+# (thư mục gốc /_len, lệnh `npx wrangler deploy`). KHÔNG cần mã Cloudflare nào.
+# Dùng: bash dua_len.sh "<lời commit>"
 set -euo pipefail
 cd "$(dirname "$0")"
-if [ -z "${CLOUDFLARE_API_TOKEN:-}" ]; then echo "LOI: thieu CLOUDFLARE_API_TOKEN trong moi truong dam may"; exit 2; fi
 python3 -c "import PIL" 2>/dev/null || pip install -q pillow
 python3 tao_web.py
-export CLOUDFLARE_ACCOUNT_ID="bcb6e5e141cd2e9d1c5b95775010f29c"
-(cd _len && npx -y wrangler@4.171.0 deploy)
-sleep 5
+git add -A tin.json nhat_ky.txt _len 2>/dev/null || git add -A
+if git diff --cached --quiet; then echo "Khong co gi moi de dua len"; else
+  git commit -q -m "${1:-Cap nhat tin $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M')}"
+  git push -q origin HEAD:main || { git pull -q --rebase origin main && git push -q origin HEAD:main; }
+fi
+echo "Cho Cloudflare dung web (~2 phut)..."; sleep 120
 echo "KIEM: $(curl -s -o /dev/null -w '%{http_code}' "https://www.goldstreetvn.com/?v=$RANDOM")"
