@@ -2,6 +2,66 @@
  "tin_nhanh": [
   {
    "ngay": "2026-12-04",
+   "gio": "22:34",
+   "nong": false,
+   "chu": "Cổ phiếu điện toán đám mây giảm mạnh vì lo ngại doanh thu OpenAI: Nebius giảm khoảng 9,8 %, Cerebras 9,7 %, CoreWeave 9,1 %, Oracle 5,8 %."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "22:05",
+   "nong": true,
+   "chu": "Nasdaq mở rộng đà giảm lên 2 %, S&P 500 giảm 1 %; Nvidia giảm hơn 8 % trong phiên Mỹ."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "22:00",
+   "nong": false,
+   "chu": "Niềm tin tiêu dùng Michigan tháng 12 (sơ bộ) đạt 55,7, cao hơn dự báo 53 và mức trước 51,5."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "21:13",
+   "nong": false,
+   "chu": "Giới quan sát Fed nhận định báo cáo việc làm gây khó hiểu: việc làm yếu nhưng thất nghiệp giảm; việc Fed có tăng lãi suất thêm hay không sẽ phụ thuộc vào số liệu CPI tuần tới."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "21:05",
+   "nong": true,
+   "chu": "Theo CME FedWatch, xác suất Fed tăng lãi suất 25 điểm cơ bản tuần tới là 92,6 %, giữ nguyên 0 %; thị trường hạ kỳ vọng tăng thêm trong 2027."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "20:36",
+   "nong": false,
+   "chu": "EUR/USD tăng hơn 50 điểm lên 1,0848, GBP/USD vượt 1,30 sau số liệu việc làm Mỹ; USD/CAD giảm xuống dưới 1,42 sau số liệu việc làm Mỹ và Canada."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "20:34",
+   "nong": false,
+   "chu": "Thị trường vẫn đặt cược Fed tăng lãi suất tuần tới, nhưng cắt giảm kỳ vọng tăng thêm trong năm 2027 sau báo cáo việc làm yếu."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "20:33",
+   "nong": true,
+   "chu": "Chỉ số DXY quay đầu giảm khoảng 0,2 % xuống 104,78 sau báo cáo việc làm Mỹ yếu hơn dự báo."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "20:32",
+   "nong": true,
+   "chu": "Vàng giao ngay bật tăng gần 70 USD lên 3.074 USD/ounce sau NFP; bạc giao ngay quanh 44,78 USD/ounce."
+  },
+  {
+   "ngay": "2026-12-04",
+   "gio": "20:30",
+   "nong": true,
+   "chu": "NFP Mỹ tháng 11 giảm 6.000 việc làm, thấp hơn nhiều so với dự báo tăng 90.000; số liệu tháng 9–10 bị điều chỉnh giảm tổng cộng 78.000."
+  },
+  {
+   "ngay": "2026-12-04",
    "gio": "18:48",
    "nong": false,
    "chu": "Nhiều ngân hàng lớn dự báo Ngân hàng Anh có thể tăng lãi suất 25 điểm cơ bản lên 4,25 % vào ngày 17/12; thị trường tiền tệ định giá xác suất khoảng 90 %."
@@ -293,7 +353,7 @@
     "sao": 3,
     "truoc": "165K",
     "du_bao": "90K",
-    "thuc_te": ""
+    "thuc_te": "-6K"
    },
    {
     "gio": "20:30",
@@ -331,9 +391,9 @@
     "co": "🇺🇸",
     "su_kien": "Niềm tin tiêu dùng Michigan tháng 12 (sơ bộ)",
     "sao": 2,
-    "truoc": "",
-    "du_bao": "",
-    "thuc_te": ""
+    "truoc": "51,5",
+    "du_bao": "53",
+    "thuc_te": "55,7"
    },
    {
     "gio": "22:00",
