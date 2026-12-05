@@ -279,11 +279,17 @@ def hinh(b, r=160, c=100, lazy=True):
     return f'<img src="/anh/tin/{a}" alt="" {"loading=lazy " if lazy else "fetchpriority=high "}width="{r}" height="{c}">' if a else '<span class="anh-trong"></span>'
 def tin_anh(b):  # 1 dòng danh sách tin: ảnh trái · tiêu đề đậm · 1 dòng tóm tắt · Theo <báo> • x giờ trước
     return f'<a class="tin-anh" href="/tin/{b["slug"]}/">{hinh(b)}<div><h3>{e(b["tieu_de"])}</h3><p>{e(b["mo_ta"])}</p>{theo(b)}</div></a>'
-def tin_nhanh_anh(t):  # tin nhanh không có bài riêng: ô chữ GS thay ảnh, câu đầu làm tiêu đề
+def anh_tin_nhanh(t):  # tin nhanh không có ảnh riêng ⇒ chọn ảnh trong kho theo từ khoá nội dung (cố định theo tin)
+    chu = unicodedata.normalize("NFC", t["chu"]).lower()
+    diem = [(sum(len(x.split()) for x in k["tag"] if _co(x, chu)), k["tep"]) for k in KHO_ANH]
+    cao = max(d for d, _ in diem)
+    ung = sorted([f for d, f in diem if d == cao] if cao else [f for f in TEP_ANH if f.startswith("bieu-do")] or sorted(TEP_ANH))
+    return sorted(ung, key=lambda f: hashlib.md5((t["ngay"] + t["gio"] + t["chu"][:40] + f).encode()).hexdigest())[0]
+def tin_nhanh_anh(t):  # tin nhanh không có bài riêng: ảnh kho theo nội dung, câu đầu làm tiêu đề
     chu = t["chu"]; m = re.match(r"(.{25,150}?[.:!?])\s+(.+)", chu)
     td, con = (m.group(1).rstrip(":"), m.group(2)) if m else (chu, "")
     h = f'/tin/{t["tin"]}/' if t.get("tin") else "/tin-nhanh/"
-    return (f'<a class="tin-anh{" nong" if t["nong"] else ""}" href="{h}"><span class="anh-trong gs">GS</span><div><h3>{e(td)}</h3>{f"<p>{e(con)}</p>" if con else ""}'
+    return (f'<a class="tin-anh{" nong" if t["nong"] else ""}" href="{h}"><img src="/anh/tin/{anh_tin_nhanh(t)}" alt="" loading="lazy" width="160" height="100"><div><h3>{e(td)}</h3>{f"<p>{e(con)}</p>" if con else ""}'
             f'<span class="nho">{TEN} • {t_bai(t["ngay"], t["gio"])}</span></div></a>')
 def ds_tin_anh(bai, tin=(), n=60):
     ds = [((b["ngay"], b["gio"]), tin_anh(b)) for b in bai] + [((t["ngay"], t["gio"]), tin_nhanh_anh(t)) for t in tin if not t.get("tin")]
