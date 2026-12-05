@@ -285,7 +285,8 @@ footer{padding:0;background:#0b1018}.chan-tren{display:grid;grid-template-column
 .mxh{display:flex;gap:8px}.mxh a{width:38px;height:38px;border-radius:50%;background:#1f2a3c;display:flex;align-items:center;justify-content:center;padding:0;color:var(--dam);font-weight:900}.mxh a:hover{background:var(--vang);color:#111}
 .chan-rr{background:#070b11;padding:20px max(16px,calc((100vw - 1280px)/2)) 6px;font-size:12.5px;line-height:1.6;color:#8390a5}.chan-rr p{margin-bottom:10px}
 .chan-day{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:space-between;padding:14px max(16px,calc((100vw - 1280px)/2));background:#070b11;border-top:1px solid #1a2230;font-size:12.5px;color:#8390a5}.chan-day nav{display:flex;gap:16px;flex-wrap:wrap}.chan-day a:hover{color:var(--vang)}
-@media(max-width:1100px){.tim-kiem{max-width:none}}
+@media(max-width:1100px){.tim-kiem{max-width:none}.trong{grid-template-columns:minmax(0,1fr)!important}.trong>*,.giua{min-width:0;max-width:100%}}
+html,body{overflow-x:hidden}
 @media(max-width:860px){
 aside{grid-template-columns:auto minmax(0,1fr) auto;grid-template-areas:"nutm logo timi";height:54px;overflow:visible;column-gap:6px;padding:0 8px}
 aside .logo{height:54px}.nut-menu{grid-area:nutm}.tim-icon{grid-area:timi}.nut-menu,.tim-icon{display:flex}.tim-kiem{display:none}
