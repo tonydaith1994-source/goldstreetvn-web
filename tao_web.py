@@ -172,15 +172,13 @@ def ds_nguon(ng):
             out.append((ten, url))
     return out
 
-# Bài cũ chưa tìm được báo gốc (5/12/2026) — tạm miễn kiểm nguồn; điền `nguon` xong thì xoá slug khỏi đây.
-CHO_NGUON = {"thi-truong-cuoc-tang-lai-suat-fed-25-diem-truoc-nfp-4-12-2026", "vang-mat-100-usd-dxy-cao-nhat-4-12-2026", "openai-chung-lai-keo-cong-nghe-va-vang"}
 def kiem_tin():
     """Chặn dựng web nếu chữ trong tin.json nhắc trang tổng hợp bị cấm, hoặc bài không có nguồn hợp lệ."""
     loi = []
     for b in D["bai"]:
         for ten, chu in [("tieu_de", b.get("tieu_de")), ("mo_ta", b.get("mo_ta"))] + [(f"than[{i}]", p) for i, p in enumerate(b.get("than", []))]:
             if cam(chu): loi.append(f'bai {b["slug"]} · {ten} nhắc "{cam(chu)}": {chu[:100]}')
-        if not ds_nguon(b.get("nguon")) and b["slug"] not in CHO_NGUON:
+        if not ds_nguon(b.get("nguon")):
             loi.append(f'bai {b["slug"]} · `nguon` trống (phải ghi báo / cơ quan gốc)')
     for t in D["tin_nhanh"]:
         if cam(t.get("chu")): loi.append(f'tin_nhanh {t["ngay"]} {t["gio"]} nhắc "{cam(t["chu"])}": {t["chu"][:100]}')
