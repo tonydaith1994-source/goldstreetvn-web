@@ -234,6 +234,7 @@ CSS_THEM = """
 .ma-ds a{display:block;border:1px solid var(--vien);border-radius:6px;padding:10px 12px;font-weight:700;color:var(--dam);font-size:14px}.ma-ds a span{display:block;font-weight:400;color:var(--mo);font-size:12px;margin-top:2px}.ma-ds a:hover{border-color:var(--cam);color:var(--cam)}
 .nen-ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.nen-ds>div{background:#111a27;border:1px solid var(--vien);border-radius:6px;padding:12px}.nen-ds svg{display:block;margin:4px 0 8px;background:#0c121b;border-radius:4px}.nen-ds h3{font-size:16px}.nen-ds p{font-size:14px;color:var(--mo);margin:0}
 .ds-trang{list-style:none;padding:0}.ds-trang li{display:flex;gap:12px;padding:10px 2px;border-bottom:1px solid var(--vien)}.ds-trang .gio{flex:none;min-width:84px}.ds-trang a{color:var(--dam);font-weight:500}.ds-trang a:hover{color:var(--vang)}ol.ds-trang{list-style:decimal;padding-left:22px}ol.ds-trang li{display:list-item}
+.ds-tin-anh{border-top:1px solid var(--vien)}.tin-anh{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--vien)}.tin-anh img,.tin-anh-trong{flex:none;width:160px;height:100px;object-fit:cover;border-radius:4px;background:#1f2a3c}.tin-anh h3{font-size:17px;line-height:1.4;color:var(--dam);margin:0 0 6px}.tin-anh:hover h3{color:var(--vang)}.tin-anh p{font-size:13.5px;color:var(--mo);margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden}@media(max-width:600px){.tin-anh{gap:10px}.tin-anh img,.tin-anh-trong{width:110px;height:72px}.tin-anh h3{font-size:15px}.tin-anh p{display:none}}
 .bai-noi{font-size:16px;line-height:1.7}.bai-noi p{margin:0 0 12px}
 """
 
@@ -604,7 +605,17 @@ def tao_them(w):
     ds = [(b["ngay"], b["gio"], b["tieu_de"], f'/tin/{b["slug"]}/') for b in BAI]
     ds += [(x["ngay"], x["gio"], x["chu"], f'/tin/{x["tin"]}/' if x.get("tin") else "/tin-nhanh/") for x in w.TIN if not x.get("tin")]
     ds.sort(key=lambda x: (x[0], x[1]), reverse=True)
-    than = h1("Tin mới nhận", "Tin và bài mới nhất theo thời gian, giờ Việt Nam — cập nhật nhiều lần mỗi ngày.") + dong_ds(ds[:60]) + cuoi
+    # kiểu "Bản tin mới nhất" của Investing (anh 5/12): ảnh trái · tiêu đề đậm · 1 dòng tóm tắt · "Theo <báo> • x giờ trước"
+    def tin_anh(b):
+        a = w.ANH.get(b["slug"]); ng = ", ".join(x for x, _ in w.ds_nguon(b.get("nguon"))) or "GoldStreetVN"
+        hinh = f'<img src="/anh/tin/{a}" alt="" loading="lazy" width="160" height="100">' if a else '<span class="tin-anh-trong"></span>'
+        return (f'<a class="tin-anh" href="/tin/{b["slug"]}/">{hinh}<div><h3>{e(b["tieu_de"])}</h3><p>{e(b["mo_ta"])}</p>'
+                f'<span class="nho">Theo {e(ng)} • <time data-t="{b["ngay"]}T{b["gio"]}:00+07:00">{b["gio"]} · {b["ngay"][8:]}/{b["ngay"][5:7]}</time></span></div></a>')
+    GIO_TRUOC = ('<script>(function(){var n=Date.now();document.querySelectorAll("time[data-t]").forEach(function(x){var p=(n-Date.parse(x.dataset.t))/6e4;'
+                 'if(!(p>=0))return;x.textContent=p<60?Math.max(1,Math.round(p))+" phút trước":p<1440?Math.round(p/60)+" giờ trước":p<10080?Math.round(p/1440)+" ngày trước":x.textContent})})();</script>')
+    than = (h1("Bản tin tài chính mới nhất", "Tin vàng, forex, kinh tế mới nhất theo thời gian, viết lại bằng tiếng Việt và ghi nguồn báo gốc.")
+            + '<div class="ds-tin-anh">' + "".join(tin_anh(b) for b in BAI[:60]) + "</div>" + GIO_TRUOC
+            + '<p class="nho" style="margin-top:12px"><a href="/tin-nhanh/" style="color:var(--vang)">Xem tin nhanh từng giờ →</a></p>' + cuoi)
     dat("/tin/moi-nhan/", "Tin mới nhận – tin vàng, forex, kinh tế mới nhất | GoldStreetVN",
         "Tin mới nhận theo thời gian: giá vàng, USD, Fed, số liệu kinh tế Mỹ, dầu và chứng khoán — cập nhật liên tục bằng tiếng Việt, giờ Việt Nam.", "📰 Tin tức · Tin mới nhận", than)
     nong = [x for x in w.TIN if x["nong"]]
