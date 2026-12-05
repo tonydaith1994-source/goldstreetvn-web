@@ -159,8 +159,9 @@ MENU = [
  ("/gia-vang/", "Giá vàng", "doc", [("/gia-vang/", "Giá vàng XAU/USD trực tiếp", []), ("/gia-bac-hom-nay/", "Giá bạc", []),
      ("/hang-hoa/bach-kim/", "Giá bạch kim", []), ("/etf/spdr-gold-trust/", "Quỹ vàng SPDR (GLD)", []),
      ("/xauusd-la-gi/", "XAUUSD là gì", []), ("/gio-giao-dich-vang/", "Giờ giao dịch vàng", []), ("/cong-cu/tinh-lai-lo/", "Tính lãi lỗ lot vàng", [])]),
- ("/tin/", "Tin tức", "doc", [("/tin/", "Tất cả tin", []), ("/tin-nhanh/", "Tin nhanh", [])]
-     + [(f"/tin/{s}/", t, []) for t, s in TIN_MUC] + [("/lich-kinh-te/", "Lịch kinh tế", [])]),
+ ("/tin/", "Tin tức", "doc", [("/tin/", "Tất cả tin", []), ("/tin/moi-nhan/", "Tin mới nhận", []), ("/tin/pho-bien/", "Phổ biến nhất", []),
+     ("/tin/nong-hoi/", "Tin nóng hổi", []), ("/tin-nhanh/", "Tin nhanh", [])]
+     + [(f"/tin/{s}/", t, []) for t, s in TIN_MUC[:4]] + [("/lich-kinh-te/", "Lịch kinh tế", [])]),
  ("/phan-tich/", "Phân tích", "doc", [("/phan-tich/", "Tổng quan thị trường", [])] + [(f"/phan-tich/#{s}", t, []) for t, s in TIN_MUC[:4]]),
  ("/ky-thuat/", "Kỹ thuật", "cot", [("Công cụ", KY_THUAT), ("Công cụ kỹ thuật khác", KY_THUAT_KHAC)]),
  ("/nha-moi-gioi/", "Nhà môi giới", "doc", [("/nha-moi-gioi/", "Sàn có hoàn phí", []), ("https://backcomdasan.com/", "Cách nhận hoàn phí", [])]),
@@ -232,6 +233,7 @@ CSS_THEM = """
 .kq table{margin-top:8px}.ma-ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin:6px 0 10px}
 .ma-ds a{display:block;border:1px solid var(--vien);border-radius:6px;padding:10px 12px;font-weight:700;color:var(--dam);font-size:14px}.ma-ds a span{display:block;font-weight:400;color:var(--mo);font-size:12px;margin-top:2px}.ma-ds a:hover{border-color:var(--cam);color:var(--cam)}
 .nen-ds{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}.nen-ds>div{background:#111a27;border:1px solid var(--vien);border-radius:6px;padding:12px}.nen-ds svg{display:block;margin:4px 0 8px;background:#0c121b;border-radius:4px}.nen-ds h3{font-size:16px}.nen-ds p{font-size:14px;color:var(--mo);margin:0}
+.ds-trang{list-style:none;padding:0}.ds-trang li{display:flex;gap:12px;padding:10px 2px;border-bottom:1px solid var(--vien)}.ds-trang .gio{flex:none;min-width:84px}.ds-trang a{color:var(--dam);font-weight:500}.ds-trang a:hover{color:var(--vang)}ol.ds-trang{list-style:decimal;padding-left:22px}ol.ds-trang li{display:list-item}
 .bai-noi{font-size:16px;line-height:1.7}.bai-noi p{margin:0 0 12px}
 """
 
@@ -596,6 +598,32 @@ def tao_them(w):
     than = h1("Tin nhanh thị trường", "Tin ngắn cập nhật nhiều lần mỗi ngày, giờ Việt Nam. Chấm đỏ là tin nóng có thể làm vàng/USD biến động mạnh.") + w.dong_tin() + cuoi
     dat("/tin-nhanh/", "Tin nhanh vàng, forex, kinh tế – cập nhật liên tục | GoldStreetVN",
         "Tin nhanh thị trường bằng tiếng Việt: giá vàng, USD, Fed, số liệu Mỹ, dầu, chứng khoán — cập nhật liên tục theo giờ Việt Nam.", "📰 Tin nhanh", than)
+    # --- Tin mới nhận · Phổ biến nhất · Tin nóng hổi (kiểu Investing, anh 5/12/2026) ---
+    def dong_ds(ds):
+        return '<ul class="ds-tin ds-trang">' + "".join(f'<li><span class="gio">{g} · {n[8:]}/{n[5:7]}</span><a href="{h}">{e(c)}</a></li>' for n, g, c, h in ds) + "</ul>"
+    ds = [(b["ngay"], b["gio"], b["tieu_de"], f'/tin/{b["slug"]}/') for b in BAI]
+    ds += [(x["ngay"], x["gio"], x["chu"], f'/tin/{x["tin"]}/' if x.get("tin") else "/tin-nhanh/") for x in w.TIN if not x.get("tin")]
+    ds.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    than = h1("Tin mới nhận", "Tin và bài mới nhất theo thời gian, giờ Việt Nam — cập nhật nhiều lần mỗi ngày.") + dong_ds(ds[:60]) + cuoi
+    dat("/tin/moi-nhan/", "Tin mới nhận – tin vàng, forex, kinh tế mới nhất | GoldStreetVN",
+        "Tin mới nhận theo thời gian: giá vàng, USD, Fed, số liệu kinh tế Mỹ, dầu và chứng khoán — cập nhật liên tục bằng tiếng Việt, giờ Việt Nam.", "📰 Tin tức · Tin mới nhận", than)
+    nong = [x for x in w.TIN if x["nong"]]
+    ds_n = [(x["ngay"], x["gio"], x["chu"], f'/tin/{x["tin"]}/' if x.get("tin") else "/tin-nhanh/") for x in nong]
+    than = (h1("Tin nóng hổi", "Tin có thể làm vàng và USD biến động mạnh: Fed, NFP, CPI, giá vàng/USD chạy mạnh. Giờ Việt Nam.")
+            + (dong_ds(ds_n[:60]) if ds_n else '<p class="nho">Chưa có tin nóng mới, xem <a href="/tin/moi-nhan/" style="color:var(--vang)">tin mới nhận</a>.</p>') + cuoi)
+    dat("/tin/nong-hoi/", "Tin nóng hổi vàng, USD, Fed hôm nay | GoldStreetVN",
+        "Tin nóng hổi làm giá vàng và đồng USD biến động: quyết định Fed, NFP, CPI, giá vàng tăng giảm mạnh — cập nhật nhanh bằng tiếng Việt.", "📰 Tin tức · Tin nóng hổi", than)
+    tam = "".join(f'<li><a href="/tin/{b["slug"]}/">{e(b["tieu_de"])}</a></li>' for b in BAI[:10])
+    than = (h1("Tin phổ biến nhất", "Xếp theo lượt đọc thật của bạn đọc GoldStreetVN trong 7 ngày qua.")
+            + f'<div id="pb-trang"><ol class="ds-pb ds-trang">{tam}</ol><p class="nho pb-ghi">Đang thống kê lượt đọc — tạm hiện bài mới nhất.</p></div>'
+            + '<script>(function(){var h=document.getElementById("pb-trang");if(!h||!window.fetch)return;'
+              'Promise.all([fetch("/api/pho-bien?n=20").then(function(r){return r.json()}),fetch("/tin/ten-bai.json").then(function(r){return r.json()})]).then(function(k){'
+              'var ds=(k[0].bai||[]).filter(function(x){return k[1][x.slug]});if(ds.length<3)return;'
+              'var ol=h.querySelector("ol");ol.innerHTML="";ds.forEach(function(x){var li=document.createElement("li"),a=document.createElement("a");'
+              'a.href="/tin/"+x.slug+"/";a.textContent=k[1][x.slug];li.appendChild(a);ol.appendChild(li)});'
+              'h.querySelector(".pb-ghi").textContent="Theo lượt đọc 7 ngày qua";})["catch"](function(){})})();</script>' + cuoi)
+    dat("/tin/pho-bien/", "Tin phổ biến nhất – bài được đọc nhiều | GoldStreetVN",
+        "Những bài tin vàng, forex, kinh tế được bạn đọc GoldStreetVN đọc nhiều nhất trong 7 ngày qua.", "📰 Tin tức · Phổ biến nhất", than)
     than = (h1("Phân tích & nhận định thị trường", "Bài phân tích giải thích vì sao tin tức quan trọng với vàng và USD, kèm tín hiệu kỹ thuật tổng hợp. Chỉ để tham khảo, không phải lời khuyên đầu tư.")
             + f'<div class="luoi2"><div><h3>Vàng XAU/USD</h3>{TA("OANDA:XAUUSD", 400)}</div><div><h3>Chỉ số DXY</h3>{TA("TVC:DXY", 400)}</div></div>'
             + "".join(f'<h2 class="muc" id="{s}">{e(t)}</h2>' + "".join(the_bai(b) for b in BAI if b["loai"] == t) for t, s in TIN_MUC[:4] if any(b["loai"] == t for b in BAI))
