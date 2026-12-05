@@ -1,0 +1,746 @@
+[
+ {
+  "tep": "vang-thoi-1.webp",
+  "mo_ta": "Thỏi vàng xếp chồng",
+  "tag": [
+   "vàng",
+   "giá vàng",
+   "xau",
+   "gold",
+   "gold bars",
+   "bullion"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1610375461246-83df859d849d",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "vang-thoi-2.webp",
+  "mo_ta": "Thỏi vàng 999.9",
+  "tag": [
+   "vàng",
+   "giá vàng",
+   "xau",
+   "gold",
+   "bullion"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1610375461369-d613b564f4c4",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "vang-thoi-3.webp",
+  "mo_ta": "Thỏi vàng trên nền tối",
+  "tag": [
+   "vàng",
+   "giá vàng",
+   "xau",
+   "gold",
+   "bullion"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1762463176312-1757d5125c85",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "vang-thoi-4.webp",
+  "mo_ta": "Đống thỏi vàng",
+  "tag": [
+   "vàng",
+   "giá vàng",
+   "dự trữ vàng",
+   "ngân hàng trung ương mua vàng",
+   "gold",
+   "gold reserves"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1718752773283-de1f92513671",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "vang-thoi-5.webp",
+  "mo_ta": "Kho vàng thỏi",
+  "tag": [
+   "vàng",
+   "dự trữ vàng",
+   "kho vàng",
+   "ngân hàng trung ương",
+   "imf",
+   "gold reserves",
+   "vault"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1691404801714-07dab9c4dbce",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "vang-xu.webp",
+  "mo_ta": "Vàng thỏi và đồng xu vàng",
+  "tag": [
+   "vàng",
+   "xu vàng",
+   "giá vàng",
+   "trú ẩn",
+   "gold",
+   "gold coins",
+   "safe haven"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1624365169364-0640dd10e180",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "vang-bac-xu.webp",
+  "mo_ta": "Đồng xu vàng và bạc",
+  "tag": [
+   "vàng",
+   "bạc",
+   "kim loại quý",
+   "gold",
+   "silver",
+   "coins",
+   "precious metals"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1624365168785-c65be9114821",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "bac-thoi-1.webp",
+  "mo_ta": "Thỏi bạc",
+  "tag": [
+   "bạc",
+   "giá bạc",
+   "xag",
+   "silver",
+   "silver bars"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1707783764111-502472d31ace",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "bac-thoi-2.webp",
+  "mo_ta": "Thỏi bạc xếp chồng",
+  "tag": [
+   "bạc",
+   "giá bạc",
+   "xag",
+   "silver",
+   "bullion"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1720637594911-fb18f28eb913",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "usd-1.webp",
+  "mo_ta": "Tờ 100 USD",
+  "tag": [
+   "usd",
+   "đô la",
+   "đồng usd",
+   "dxy",
+   "dollar",
+   "us dollar"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1593672715438-d88a70629abe",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "usd-2.webp",
+  "mo_ta": "Chân dung trên tờ 100 USD",
+  "tag": [
+   "usd",
+   "đô la",
+   "đồng usd",
+   "dxy",
+   "dollar",
+   "fed"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1623118176012-9b0c6fa0712d",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "usd-3.webp",
+  "mo_ta": "Xấp tiền 100 USD",
+  "tag": [
+   "usd",
+   "đô la",
+   "đồng usd",
+   "dxy",
+   "dollar",
+   "cash"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1771736006836-e4fd9493bc75",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "fed-1.webp",
+  "mo_ta": "Tòa nhà tài chính ở Mỹ có cờ Mỹ",
+  "tag": [
+   "fed",
+   "lãi suất",
+   "ngân hàng",
+   "federal reserve",
+   "us economy"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1633059050703-0f1b50828402",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "fed-chicago.webp",
+  "mo_ta": "Tòa nhà Ngân hàng Dự trữ Liên bang Chicago",
+  "tag": [
+   "fed",
+   "lãi suất",
+   "cục dự trữ liên bang",
+   "federal reserve",
+   "rate"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1783571856194-004fac25c615",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "wall-street-1.webp",
+  "mo_ta": "Sở Giao dịch Chứng khoán New York",
+  "tag": [
+   "chứng khoán",
+   "phố wall",
+   "cổ phiếu",
+   "s&p 500",
+   "dow jones",
+   "wall street",
+   "stocks",
+   "nyse"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1534469650761-fce6cc26ac0d",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "wall-street-2.webp",
+  "mo_ta": "Mặt tiền Sở Giao dịch New York với cờ Mỹ",
+  "tag": [
+   "chứng khoán",
+   "phố wall",
+   "cổ phiếu",
+   "wall street",
+   "stocks"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1778406466505-6129d0555557",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "chung-khoan-1.webp",
+  "mo_ta": "Màn hình biểu đồ chứng khoán",
+  "tag": [
+   "chứng khoán",
+   "cổ phiếu",
+   "thị trường",
+   "stock market",
+   "screen"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "chung-khoan-2.webp",
+  "mo_ta": "Bảng điện tử chỉ số SPY",
+  "tag": [
+   "chứng khoán",
+   "s&p 500",
+   "cổ phiếu",
+   "thị trường",
+   "stock ticker"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1648275913341-7973ae7bc9b3",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "bieu-do-nen-1.webp",
+  "mo_ta": "Biểu đồ nến giảm",
+  "tag": [
+   "biểu đồ",
+   "phân tích kỹ thuật",
+   "giảm",
+   "lao dốc",
+   "thị trường",
+   "candlestick",
+   "chart"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "bieu-do-nen-2.webp",
+  "mo_ta": "Biểu đồ nến trên màn hình tối",
+  "tag": [
+   "biểu đồ",
+   "phân tích kỹ thuật",
+   "thị trường",
+   "forex",
+   "chart",
+   "trading"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1689732888407-310424e3a372",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "bieu-do-nen-3.webp",
+  "mo_ta": "Bảng giá nhiều thị trường",
+  "tag": [
+   "biểu đồ",
+   "thị trường",
+   "dxy",
+   "chỉ số",
+   "chart",
+   "trading"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1649003515353-c58a239cf662",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "dau-gian-khoan-1.webp",
+  "mo_ta": "Giàn bơm dầu lúc hoàng hôn",
+  "tag": [
+   "dầu",
+   "giá dầu",
+   "wti",
+   "brent",
+   "opec",
+   "oil",
+   "crude"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1516199423456-1f1e91b06f25",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "dau-gian-khoan-2.webp",
+  "mo_ta": "Giàn khoan dầu ngoài khơi lúc hoàng hôn",
+  "tag": [
+   "dầu",
+   "giá dầu",
+   "opec",
+   "brent",
+   "oil rig"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1633829131104-e2134f75c6e5",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "dau-gian-khoan-3.webp",
+  "mo_ta": "Giàn khoan dầu ngoài khơi",
+  "tag": [
+   "dầu",
+   "giá dầu",
+   "năng lượng",
+   "opec",
+   "oil",
+   "offshore"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1578356058390-f58c575337a2",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "dau-thung.webp",
+  "mo_ta": "Thùng dầu",
+  "tag": [
+   "dầu",
+   "giá dầu",
+   "năng lượng",
+   "oil barrels"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1558617867-659c667b6809",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "loc-dau.webp",
+  "mo_ta": "Nhà máy lọc dầu",
+  "tag": [
+   "dầu",
+   "lọc dầu",
+   "năng lượng",
+   "khí đốt",
+   "refinery",
+   "energy"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1786532852011-443cba5dc9fe",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "ecb-1.webp",
+  "mo_ta": "Tòa nhà có biểu tượng Liên minh châu Âu",
+  "tag": [
+   "châu âu",
+   "eu",
+   "euro",
+   "ecb",
+   "eurozone",
+   "europe"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1594811815859-c354d5afc3dc",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "ecb-co-eu.webp",
+  "mo_ta": "Cờ Liên minh châu Âu trên mặt kính tòa nhà",
+  "tag": [
+   "châu âu",
+   "eu",
+   "ecb",
+   "euro",
+   "europe"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1774771759351-5ea38c80b041",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "frankfurt.webp",
+  "mo_ta": "Frankfurt, nơi đặt trụ sở ECB",
+  "tag": [
+   "ecb",
+   "ngân hàng trung ương châu âu",
+   "euro",
+   "đức",
+   "frankfurt",
+   "eur/usd"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1783190351082-47305ddbf564",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "tokyo-1.webp",
+  "mo_ta": "Tokyo nhìn từ trên cao",
+  "tag": [
+   "nhật bản",
+   "boj",
+   "tokyo",
+   "yên",
+   "japan",
+   "bank of japan"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1513407030348-c983a97b98d8",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "tokyo-2.webp",
+  "mo_ta": "Tokyo lúc hoàng hôn",
+  "tag": [
+   "nhật bản",
+   "boj",
+   "tokyo",
+   "japan"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1779275859289-9bcf24ee065a",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "yen-1.webp",
+  "mo_ta": "Tiền giấy yên Nhật",
+  "tag": [
+   "yên",
+   "đồng yên",
+   "usd/jpy",
+   "jpy",
+   "boj",
+   "yen"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1631067958403-dcfb819057da",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "yen-xu.webp",
+  "mo_ta": "Tiền xu và tiền giấy yên Nhật",
+  "tag": [
+   "yên",
+   "đồng yên",
+   "usd/jpy",
+   "jpy",
+   "yen"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1638879706487-646f8631b0a2",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "nhan-dan-te-1.webp",
+  "mo_ta": "Tiền giấy nhân dân tệ",
+  "tag": [
+   "trung quốc",
+   "nhân dân tệ",
+   "yuan",
+   "cny",
+   "pboc",
+   "china"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1554209721-7e096fb52635",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "nhan-dan-te-usd.webp",
+  "mo_ta": "Nhân dân tệ và đô la Mỹ",
+  "tag": [
+   "trung quốc",
+   "nhân dân tệ",
+   "usd",
+   "thương mại",
+   "thuế quan",
+   "mỹ - trung",
+   "china",
+   "tariff"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1572791035467-379a14a6dafd",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "euro-1.webp",
+  "mo_ta": "Tiền giấy euro",
+  "tag": [
+   "euro",
+   "eur",
+   "eur/usd",
+   "châu âu",
+   "ecb"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1621280336935-ed7cae618aac",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "euro-2.webp",
+  "mo_ta": "Xấp tiền euro",
+  "tag": [
+   "euro",
+   "eur",
+   "eur/usd",
+   "châu âu"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1579170053380-58064b2dee67",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "bitcoin-1.webp",
+  "mo_ta": "Đồng bitcoin trước màn hình giao dịch",
+  "tag": [
+   "bitcoin",
+   "btc",
+   "tiền điện tử",
+   "crypto",
+   "tiền số"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "bitcoin-vang.webp",
+  "mo_ta": "Bitcoin trên quặng vàng",
+  "tag": [
+   "bitcoin",
+   "tiền điện tử",
+   "crypto",
+   "vàng",
+   "vàng kỹ thuật số"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1623227413711-25ee4388dae3",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "viec-lam-1.webp",
+  "mo_ta": "Công nhân xây dựng lúc hoàng hôn",
+  "tag": [
+   "việc làm",
+   "nfp",
+   "bảng lương",
+   "lao động",
+   "thất nghiệp",
+   "jobs",
+   "payrolls"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1579847188804-ecba0e2ea330",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "viec-lam-can-cau.webp",
+  "mo_ta": "Công trình và cần cẩu",
+  "tag": [
+   "việc làm",
+   "xây dựng",
+   "tăng trưởng",
+   "gdp",
+   "kinh tế",
+   "construction"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "viec-lam-2.webp",
+  "mo_ta": "Công nhân trên khung nhà",
+  "tag": [
+   "việc làm",
+   "nfp",
+   "lao động",
+   "jolts",
+   "jobs",
+   "workers"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1587582423116-ec07293f0395",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "lam-phat-sieu-thi.webp",
+  "mo_ta": "Xe đẩy trong siêu thị",
+  "tag": [
+   "lạm phát",
+   "cpi",
+   "pce",
+   "giá tiêu dùng",
+   "bán lẻ",
+   "inflation",
+   "retail"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1601598851547-4302969d0614",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "lam-phat-xe-day.webp",
+  "mo_ta": "Hàng xe đẩy mua sắm",
+  "tag": [
+   "lạm phát",
+   "cpi",
+   "tiêu dùng",
+   "bán lẻ",
+   "doanh số bán lẻ",
+   "shopping"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1617817236914-795f5a551eb4",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "chien-ham-1.webp",
+  "mo_ta": "Tàu chiến trên biển",
+  "tag": [
+   "địa chính trị",
+   "chiến sự",
+   "xung đột",
+   "quân sự",
+   "căng thẳng",
+   "warship"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1708342421457-9c59f4843fe1",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "chien-ham-2.webp",
+  "mo_ta": "Tàu sân bay",
+  "tag": [
+   "địa chính trị",
+   "quân sự",
+   "trung đông",
+   "căng thẳng",
+   "navy"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1685178362030-9b574eb9ae7c",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "ban-do-the-gioi.webp",
+  "mo_ta": "Bản đồ thế giới",
+  "tag": [
+   "địa chính trị",
+   "thế giới",
+   "toàn cầu",
+   "oecd",
+   "thương mại",
+   "world map"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1524661135-423995f22d0b",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "trai-dat.webp",
+  "mo_ta": "Trái Đất nhìn từ không gian",
+  "tag": [
+   "toàn cầu",
+   "kinh tế thế giới",
+   "tăng trưởng",
+   "oecd",
+   "imf",
+   "world",
+   "global"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1451187580459-43490279c0fa",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "tiem-vang.webp",
+  "mo_ta": "Trang sức vàng trong cửa hàng",
+  "tag": [
+   "vàng nhẫn",
+   "vàng miếng",
+   "tiệm vàng",
+   "sjc",
+   "giá vàng trong nước",
+   "jewelry"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1717409014701-8e630ff057f3",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "trang-suc-vang.webp",
+  "mo_ta": "Vòng vàng trưng bày",
+  "tag": [
+   "vàng nhẫn",
+   "trang sức",
+   "tiệm vàng",
+   "ấn độ",
+   "nhu cầu vàng",
+   "jewelry"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1709295208567-ce817387e977",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "rupee.webp",
+  "mo_ta": "Tiền giấy rupee Ấn Độ",
+  "tag": [
+   "ấn độ",
+   "rupee",
+   "rbi",
+   "india"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1565371767810-ef913a6c8315",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "rupee-xu.webp",
+  "mo_ta": "Tiền xu và tiền giấy rupee",
+  "tag": [
+   "ấn độ",
+   "rupee",
+   "rbi",
+   "india"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1565373679107-344d38dbf734",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "may-chu.webp",
+  "mo_ta": "Trung tâm dữ liệu",
+  "tag": [
+   "công nghệ",
+   "ai",
+   "trí tuệ nhân tạo",
+   "openai",
+   "nvidia",
+   "chip",
+   "tech",
+   "data center"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1584169417032-d34e8d805e8b",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ },
+ {
+  "tep": "co-viet-nam.webp",
+  "mo_ta": "Cờ Việt Nam",
+  "tag": [
+   "việt nam",
+   "vnd",
+   "usd/vnd",
+   "tỷ giá",
+   "nhnn",
+   "vietnam"
+  ],
+  "nguon": "https://images.unsplash.com/photo-1745267652662-a53a538ec4dc",
+  "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
+ }
+]

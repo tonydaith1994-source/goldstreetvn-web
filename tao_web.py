@@ -1,6 +1,6 @@
 # VNGoldstreet (goldstreetvn.com) — dựng web tin tức tĩnh từ tin.json vào bd-website/_len
 # Chạy: python tao_web.py   (sau đó deploy trong _len bằng wrangler)
-import json, html, datetime, pathlib, shutil, sys
+import json, html, datetime, pathlib, shutil, sys, re, hashlib, unicodedata
 from PIL import Image, ImageDraw, ImageFont
 
 GOC = pathlib.Path(__file__).parent
@@ -63,6 +63,18 @@ BIEU_DO = tv("advanced-chart", {"autosize": False, "width": "100%", "height": 52
 # Menu 2–3 tầng kiểu Investing (thả dọc có ›, bảng nhiều cột) + hàng tầng 2 theo mục đang xem: ở trang_them.py
 import trang_them
 CSS += trang_them.CSS_THEM
+# ảnh bài + 2 hộp cột phải (Tin mới nhận, Phổ biến nhất) — cùng màu tối kiểu Investing
+CSS += (".the-bai.co-anh{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;align-items:start}"
+        ".the-bai img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;border:1px solid var(--vien);background:#1f2a3c}"
+        ".the-bai.co-anh h2{margin-top:2px}"
+        "@media(max-width:600px){.the-bai.co-anh{grid-template-columns:118px minmax(0,1fr);gap:12px}.the-bai.co-anh p{display:none}.the-bai.co-anh h2{font-size:15.5px}}"
+        ".anh-bai{margin:4px 0 16px}.anh-bai img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--vien);background:#1f2a3c}"
+        ".anh-bai figcaption{color:var(--mo);font-size:12px;margin-top:6px}"
+        ".ds-tin{list-style:none}.ds-tin li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--vien);font-size:14px;line-height:1.4}"
+        ".ds-tin li:last-child{border-bottom:0}.ds-tin .gio{min-width:40px;font-size:12.5px}.ds-tin a:hover,.ds-pb a:hover{color:var(--vang)}"
+        ".ds-pb{list-style:none;counter-reset:pb}.ds-pb li{counter-increment:pb;display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--vien);font-size:14px;line-height:1.4}"
+        ".ds-pb li:last-child{border-bottom:0}.ds-pb li:before{content:counter(pb);flex:none;width:22px;height:22px;border-radius:50%;background:#1f2a3c;color:var(--vang);font:700 12px/22px Roboto,Arial,sans-serif;text-align:center}"
+        ".hop-tin .xem-them{display:inline-block;margin-top:8px;color:var(--vang);font-size:13px;font-weight:700}.pb-ghi{margin-top:6px}")
 
 SAN = [  # số hoàn phí đã kiểm (anh chốt), link đối tác giống backcomdasan.com
     ("Exness", "/anh/Exness.png", "8$", "https://one.toexness.com/a/qk5h0ao8tt"),
@@ -81,11 +93,12 @@ SAN_HTML = ('<h2 class="muc">Sàn có hoàn phí khi giao dịch vàng</h2><div 
 def cot_phai():
     return f"""<div class="cot-phai">
 <div><h3>Giá thị trường trực tiếp</h3>{GIA_THI_TRUONG}</div>
+{HOP_MOI}{HOP_PHO_BIEN}
 <div><h3>Kế hoạch giao dịch vàng mỗi sáng</h3><p>Bảo Đại chia sẻ nhận định XAUUSD hằng ngày và cập nhật tin nóng trong nhóm Telegram.</p><a class="nut tim" href="{NHOM}" rel="noopener">Vào nhóm Telegram</a><a class="nut vien" href="{TG}" rel="noopener">Nhắn @baodai1994</a></div>
 <div><h3>Giao dịch vàng? Nhận lại phí mỗi ngày</h3><p>Hoàn phí trên Exness, VT Markets, StarTrader, ThinkMarkets, GTC — tối đa 45$/lot vàng.</p><a class="nut vang" href="https://backcomdasan.com/">Xem mức hoàn phí</a><a class="nut vien" href="{HP}" rel="noopener">Backcom Automatic</a></div>
 </div>"""
 
-def trang(duong, tieu_de, mo_ta, tieu_de_dau, than, ld=None, phai=True, loai="website", them_dau=""):
+def trang(duong, tieu_de, mo_ta, tieu_de_dau, than, ld=None, phai=True, loai="website", them_dau="", anh=None):
     url = WEB + duong
     menu = trang_them.menu_html(duong)
     MENU_PHU = "".join(f'<a href="{h}">{t}</a>' for h, t in trang_them.menu_phu(duong))
@@ -104,7 +117,7 @@ def trang(duong, tieu_de, mo_ta, tieu_de_dau, than, ld=None, phai=True, loai="we
 <meta name="description" content="{e(mo_ta)}">
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.png" type="image/png"><link rel="icon" href="/logo-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:site_name" content="{TEN}"><meta property="og:type" content="{loai}"><meta property="og:title" content="{e(tieu_de)}"><meta property="og:description" content="{e(mo_ta)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{WEB}/logo-512.png"><meta property="og:locale" content="vi_VN">
+<meta property="og:site_name" content="{TEN}"><meta property="og:type" content="{loai}"><meta property="og:title" content="{e(tieu_de)}"><meta property="og:description" content="{e(mo_ta)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{anh or WEB + "/logo-512.png"}">{'<meta name="twitter:card" content="summary_large_image">' if anh else ""}<meta property="og:locale" content="vi_VN">
 <meta name="theme-color" content="#0f1520">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>{CSS}</style>{them_dau}{ldt}
@@ -140,25 +153,103 @@ THI_TRUONG = tv("market-overview", {"colorTheme": CHU_DE, "dateRange": "1D", "sh
 
 BAI = sorted(D["bai"], key=lambda b: (b["ngay"], b["gio"]), reverse=True)
 TIN = sorted(D["tin_nhanh"], key=lambda t: (t["ngay"], t["gio"]), reverse=True)
+HOP_MOI = HOP_PHO_BIEN = ""  # dựng trong tao() (sau khi có ANH)
 
 # Nguồn bài: chỉ ghi NƠI PHÁT RA TIN GỐC (Reuters, Fed, BLS…), bài đứng tên GoldStreetVN tổng hợp.
 # Trang tổng hợp lại (Investing, VNWallStreet, CafeF, Vietstock, Telegram) KHÔNG BAO GIỜ hiện tên.
-CAM_NGUON = ("investing", "wallstreet", "wall street", "vnws", "t.me", "telegram", "cafef", "vietstock")
-def nguon_html(ng):
+# (anh Bảo Đại 5/12/2026: "tổng hợp theo báo nào thì viết theo báo đó" — CafeF, Vietstock, Kitco, Reuters… được ghi)
+CAM_NGUON = ("investing", "wallstreet", "wall street", "vnws", "t.me", "telegram")
+def cam(s):
+    s = (s or "").lower().replace("wall street journal", "")  # WSJ là báo gốc, được ghi
+    return next((c for c in CAM_NGUON if c in s), None)
+def ds_nguon(ng):
     ds = ng if isinstance(ng, list) else ([{"ten": x.strip()} for x in ng.split(",")] if ng else [])
-    ok = []
+    out = []
     for x in ds:
         x = x if isinstance(x, dict) else {"ten": str(x)}
         ten, url = (x.get("ten") or "").strip(), (x.get("url") or "").strip()
-        if not ten or any(c in (ten + " " + url).lower() for c in CAM_NGUON):
-            continue
+        if ten and not cam(ten + " " + url):
+            out.append((ten, url))
+    return out
+
+# Bài cũ chưa tìm được báo gốc (5/12/2026) — tạm miễn kiểm nguồn; điền `nguon` xong thì xoá slug khỏi đây.
+CHO_NGUON = {"thi-truong-cuoc-tang-lai-suat-fed-25-diem-truoc-nfp-4-12-2026", "vang-mat-100-usd-dxy-cao-nhat-4-12-2026", "openai-chung-lai-keo-cong-nghe-va-vang"}
+def kiem_tin():
+    """Chặn dựng web nếu chữ trong tin.json nhắc trang tổng hợp bị cấm, hoặc bài không có nguồn hợp lệ."""
+    loi = []
+    for b in D["bai"]:
+        for ten, chu in [("tieu_de", b.get("tieu_de")), ("mo_ta", b.get("mo_ta"))] + [(f"than[{i}]", p) for i, p in enumerate(b.get("than", []))]:
+            if cam(chu): loi.append(f'bai {b["slug"]} · {ten} nhắc "{cam(chu)}": {chu[:100]}')
+        if not ds_nguon(b.get("nguon")) and b["slug"] not in CHO_NGUON:
+            loi.append(f'bai {b["slug"]} · `nguon` trống (phải ghi báo / cơ quan gốc)')
+    for t in D["tin_nhanh"]:
+        if cam(t.get("chu")): loi.append(f'tin_nhanh {t["ngay"]} {t["gio"]} nhắc "{cam(t["chu"])}": {t["chu"][:100]}')
+    if loi:
+        print("LOI NGUON — sửa tin.json rồi dựng lại (chỉ ghi nguồn gốc):", *loi, sep="\n  ", file=sys.stderr)
+        sys.exit(1)
+
+def nguon_html(ng):
+    ok = []
+    for ten, url in ds_nguon(ng):
         ok.append(f'<a href="{e(url)}" rel="nofollow noopener" target="_blank">{e(ten)}</a>' if url.startswith("http") else e(ten))
     theo = f" · Theo {', '.join(ok)}" if ok else ""
     return f'<div class="nguon"><b>{TEN} tổng hợp</b>{theo}</div>'
 
+# ---------- ảnh bài (kho ảnh miễn phí Unsplash: anh_tin/, chép vào _len/anh/tin/ khi dựng) ----------
+KHO_ANH = json.loads((GOC / "anh_tin" / "kho.json").read_text(encoding="utf-8-sig"))
+TEP_ANH = {x["tep"] for x in KHO_ANH}
+def _co(tag, chu): return re.search(r"(?<!\w)" + re.escape(tag) + r"(?!\w)", chu) is not None
+def gan_anh():
+    """`anh` trong tin.json nếu có; không có ⇒ tự chọn theo từ khoá loai/tieu_de (cố định, 2 bài liền nhau không trùng ảnh)."""
+    anh, truoc = {}, None
+    for b in sorted(D["bai"], key=lambda b: (b["ngay"], b["gio"], b["slug"])):
+        a = b.get("anh")
+        if a not in TEP_ANH:
+            chu = unicodedata.normalize("NFC", b["tieu_de"] + " " + b["loai"]).lower()
+            diem = [(sum(len(t.split()) for t in x["tag"] if _co(t, chu)), x["tep"]) for x in KHO_ANH]
+            cao = max(d for d, _ in diem)
+            ung = [t for d, t in diem if d == cao and t != truoc] if cao else [t for t in TEP_ANH if t.startswith("bieu-do") and t != truoc]
+            ung = ung or [t for d, t in diem if d == cao]
+            ung.sort(key=lambda t: hashlib.md5((b["slug"] + t).encode()).hexdigest())
+            a = ung[0]
+        anh[b["slug"]] = truoc = a
+    return anh
+ANH = gan_anh()
+def chep_anh():
+    dich = LEN / "anh" / "tin"; dich.mkdir(parents=True, exist_ok=True)
+    for f in (GOC / "anh_tin").glob("*.webp"):
+        o = dich / f.name
+        if not o.exists() or o.stat().st_size != f.stat().st_size: shutil.copy2(f, o)
+
 def the_bai(b):
-    return (f'<a class="the-bai" href="/tin/{b["slug"]}/"><span class="nhan">{e(b["loai"])}</span><span class="nho">{b["gio"]} · {b["ngay"][8:]}/{b["ngay"][5:7]}</span>'
-            f'<h2>{e(b["tieu_de"])}</h2><p>{e(b["mo_ta"])}</p></a>')
+    a = ANH.get(b["slug"])
+    hinh = f'<img src="/anh/tin/{a}" alt="" loading="lazy" width="1200" height="675">' if a else ""
+    return (f'<a class="the-bai{" co-anh" if a else ""}" href="/tin/{b["slug"]}/">{hinh}<div><span class="nhan">{e(b["loai"])}</span><span class="nho">{b["gio"]} · {b["ngay"][8:]}/{b["ngay"][5:7]}</span>'
+            f'<h2>{e(b["tieu_de"])}</h2><p>{e(b["mo_ta"])}</p></div></a>')
+
+# ---------- cột phải: "Tin mới nhận" (tĩnh) + "Phổ biến nhất" (lượt đọc thật từ /api/pho-bien) ----------
+def hop_moi(n=6):
+    ds = [(b["ngay"], b["gio"], b["tieu_de"], f'/tin/{b["slug"]}/') for b in BAI]
+    ds += [(t["ngay"], t["gio"], t["chu"], f'/tin/{t["tin"]}/' if t.get("tin") else "/tin-nhanh/") for t in TIN]
+    ds.sort(key=lambda x: (x[0], x[1]), reverse=True)
+    out, da = [], set()
+    for ngay, gio, chu, h in ds:
+        if h != "/tin-nhanh/" and h in da: continue
+        da.add(h); chu = chu if len(chu) <= 110 else chu[:107].rsplit(" ", 1)[0] + "…"
+        out.append(f'<li><span class="gio">{gio}</span><a href="{h}">{e(chu)}</a></li>')
+        if len(out) == n: break
+    return f'<div class="hop-tin"><h3>Tin mới nhận</h3><ul class="ds-tin">{"".join(out)}</ul><a class="xem-them" href="/tin-nhanh/">Xem tất cả tin nhanh →</a></div>'
+
+def hop_pho_bien():
+    moi = "".join(f'<li><a href="/tin/{b["slug"]}/">{e(b["tieu_de"])}</a></li>' for b in BAI[:5])
+    return ('<div class="hop-tin" id="pho-bien"><h3>Phổ biến nhất</h3><ol class="ds-pb">' + moi + '</ol>'
+            '<p class="nho pb-ghi">Đang thống kê lượt đọc — tạm hiện bài mới nhất.</p></div>'
+            '<script>(function(){var h=document.getElementById("pho-bien");if(!h||!window.fetch)return;'
+            'Promise.all([fetch("/api/pho-bien").then(function(r){return r.json()}),fetch("/tin/ten-bai.json").then(function(r){return r.json()})]).then(function(k){'
+            'var ds=(k[0].bai||[]).filter(function(x){return k[1][x.slug]});if(ds.length<3)return;'
+            'var ol=h.querySelector("ol");ol.innerHTML="";ds.forEach(function(x){var li=document.createElement("li"),a=document.createElement("a");'
+            'a.href="/tin/"+x.slug+"/";a.textContent=k[1][x.slug];li.appendChild(a);ol.appendChild(li)});'
+            'var g=h.querySelector(".pb-ghi");g.textContent="Theo lượt đọc 7 ngày qua";})["catch"](function(){})})();</script>')
 
 def dong_tin():
     out, ngay = [], None
@@ -181,6 +272,12 @@ def bang_lich(ngan=False):
             + "".join(rows) + "</tbody></table></div>")
 
 def tao():
+    global HOP_MOI, HOP_PHO_BIEN
+    kiem_tin()
+    chep_anh()
+    HOP_MOI, HOP_PHO_BIEN = hop_moi(), hop_pho_bien()
+    (LEN / "tin").mkdir(parents=True, exist_ok=True)
+    (LEN / "tin" / "ten-bai.json").write_text(json.dumps({b["slug"]: b["tieu_de"] for b in BAI}, ensure_ascii=False, separators=(",", ":")), encoding="utf-8", newline="\n")
     if not (LEN / "logo-512.png").exists():  # logo đã có ⇒ giữ nguyên (máy đám mây không có font Windows)
         ve_bieu_tuong()
     hom_nay = ngay_vn(D["lich"]["ngay"])
@@ -212,20 +309,24 @@ def tao():
     for b in BAI:
         duong = f'/tin/{b["slug"]}/'
         iso = f'{b["ngay"]}T{b["gio"]}:00+07:00'
+        anh_url = f'{WEB}/anh/tin/{ANH[b["slug"]]}'
         ld = {"@context": "https://schema.org", "@type": "NewsArticle", "headline": b["tieu_de"], "description": b["mo_ta"],
               "datePublished": iso, "dateModified": iso, "inLanguage": "vi", "mainEntityOfPage": WEB + duong,
-              "image": [WEB + "/logo-512.png"], "author": {"@type": "Organization", "name": TEN, "url": WEB + "/"},
+              "image": [anh_url], "author": {"@type": "Organization", "name": TEN, "url": WEB + "/"},
               "publisher": {"@type": "Organization", "name": TEN, "logo": {"@type": "ImageObject", "url": WEB + "/logo-512.png"}}}
         khac = "".join(the_bai(x) for x in BAI if x is not b)[:100000]
         than = (f'<article class="bai"><span class="nhan">{e(b["loai"])}</span><span class="nho">{ngay_vn(b["ngay"])} · {b["gio"]} (giờ VN)</span>'
-                f'<h1>{e(b["tieu_de"])}</h1><p class="sapo">{e(b["mo_ta"])}</p>'
+                f'<h1>{e(b["tieu_de"])}</h1><figure class="anh-bai"><img src="/anh/tin/{ANH[b["slug"]]}" alt="{e(b["tieu_de"])}" width="1200" height="675" fetchpriority="high"><figcaption>Ảnh minh hoạ</figcaption></figure>'
+                f'<p class="sapo">{e(b["mo_ta"])}</p>'
                 + "".join(f"<p>{e(p)}</p>" for p in b["than"])
                 + nguon_html(b.get("nguon"))
                 + f'<div class="keo"><h3>Nhận tin nóng + kế hoạch vàng mỗi sáng</h3><p>Vào nhóm Telegram của Bảo Đại để nhận tin như thế này sớm nhất. Đang giao dịch vàng? Nhận lại tới 45$ mỗi lot phí giao dịch.</p>'
                 f'<div class="hai" style="margin-top:12px"><a class="nut tim" href="{NHOM}">Vào nhóm Telegram</a><a class="nut vang" href="https://backcomdasan.com/">Nhận hoàn phí</a></div></div>'
-                f'</article>{SAN_HTML}<h2 class="muc">Tin khác</h2>{khac}')
+                f'</article>{SAN_HTML}<h2 class="muc">Tin khác</h2>{khac}'
+                f'<script>(function(){{try{{var s="{b["slug"]}",k="xem:"+s;if(sessionStorage.getItem(k))return;sessionStorage.setItem(k,1);'
+                f'navigator.sendBeacon&&navigator.sendBeacon("/api/xem",new Blob([JSON.stringify({{slug:s}})],{{type:"application/json"}}))}}catch(e){{}}}})();</script>')
         ghi(duong, trang(duong, f'{b["tieu_de"]} | {TEN}', b["mo_ta"], f'📰 {e(b["loai"])}', than, ld=ld, loai="article",
-                         them_dau=f'<meta property="article:published_time" content="{iso}">'))
+                         them_dau=f'<meta property="article:published_time" content="{iso}">', anh=anh_url))
     # kiến thức (trang trả lời câu hỏi, kiểu Investing)
     for k in KT:
         duong = f'/{k["slug"]}/'

@@ -1,7 +1,10 @@
 {
   "name": "goldstreetvn",
   "compatibility_date": "2026-11-04",
-  "assets": { "directory": "." },
+  // worker.js chỉ chạy cho /api/* (đếm lượt đọc + "Phổ biến nhất"); mọi đường khác phục vụ thẳng file tĩnh
+  "main": "worker.js",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "kv_namespaces": [{ "binding": "XEM", "id": "fc0d245e076a4459a907253f0dadecf7" }],
   "routes": [
     { "pattern": "goldstreetvn.com", "custom_domain": true },
     { "pattern": "www.goldstreetvn.com", "custom_domain": true }
