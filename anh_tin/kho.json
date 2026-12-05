@@ -196,13 +196,10 @@
   "tep": "wall-street-1.webp",
   "mo_ta": "Sở Giao dịch Chứng khoán New York",
   "tag": [
-   "chứng khoán",
    "phố wall",
-   "cổ phiếu",
    "s&p 500",
    "dow jones",
    "wall street",
-   "stocks",
    "nyse"
   ],
   "nguon": "https://images.unsplash.com/photo-1534469650761-fce6cc26ac0d",
@@ -212,11 +209,8 @@
   "tep": "wall-street-2.webp",
   "mo_ta": "Mặt tiền Sở Giao dịch New York với cờ Mỹ",
   "tag": [
-   "chứng khoán",
    "phố wall",
-   "cổ phiếu",
-   "wall street",
-   "stocks"
+   "wall street"
   ],
   "nguon": "https://images.unsplash.com/photo-1778406466505-6129d0555557",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -229,7 +223,11 @@
    "cổ phiếu",
    "thị trường",
    "stock market",
-   "screen"
+   "screen",
+   "nasdaq",
+   "vốn hoá",
+   "vốn hóa",
+   "stocks"
   ],
   "nguon": "https://images.unsplash.com/photo-1560221328-12fe60f83ab8",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -242,7 +240,11 @@
    "s&p 500",
    "cổ phiếu",
    "thị trường",
-   "stock ticker"
+   "stock ticker",
+   "nasdaq",
+   "vốn hoá",
+   "vốn hóa",
+   "stocks"
   ],
   "nguon": "https://images.unsplash.com/photo-1648275913341-7973ae7bc9b3",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -253,11 +255,16 @@
   "tag": [
    "biểu đồ",
    "phân tích kỹ thuật",
-   "giảm",
    "lao dốc",
    "thị trường",
    "candlestick",
-   "chart"
+   "chart",
+   "cổ phiếu",
+   "chứng khoán",
+   "nasdaq",
+   "vốn hoá",
+   "vốn hóa",
+   "stocks"
   ],
   "nguon": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -271,7 +278,13 @@
    "thị trường",
    "forex",
    "chart",
-   "trading"
+   "trading",
+   "cổ phiếu",
+   "chứng khoán",
+   "nasdaq",
+   "vốn hoá",
+   "vốn hóa",
+   "stocks"
   ],
   "nguon": "https://images.unsplash.com/photo-1689732888407-310424e3a372",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -285,7 +298,13 @@
    "dxy",
    "chỉ số",
    "chart",
-   "trading"
+   "trading",
+   "cổ phiếu",
+   "chứng khoán",
+   "nasdaq",
+   "vốn hoá",
+   "vốn hóa",
+   "stocks"
   ],
   "nguon": "https://images.unsplash.com/photo-1649003515353-c58a239cf662",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
