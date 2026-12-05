@@ -470,12 +470,15 @@ def tao():
         lk = ('<h2 class="muc">Công cụ và bài liên quan</h2><div class="kt">' + "".join(f'<a href="{h}">{e(t)}</a>' for h, t in k["lien_ket"]) + "</div>") if k.get("lien_ket") else ""
         hoi = "".join(f"<details open><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in k["hoi"])
         ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in k["hoi"]]}
-        than = (f'<article class="bai"><span class="nhan">{e(k["nhom"])}</span><h1>{e(k["h1"])}</h1><p class="sapo">{e(k["mo_ta"])}</p>{bd}{noi}{lk}'
+        hk = (f'<figure class="anh-bai"><img src="/anh/tin/{k["anh"]}" alt="{e(k["h1"])}" width="1200" height="675" fetchpriority="high"><figcaption>Ảnh minh hoạ</figcaption></figure>' if k.get("anh") in TEP_ANH else "")
+        ngk = nguon_html(k["nguon"]) if k.get("nguon") else ""
+        than = (f'<article class="bai"><span class="nhan">{e(k["nhom"])}</span><h1>{e(k["h1"])}</h1>{hk}<p class="sapo">{e(k["mo_ta"])}</p>{bd}{noi}{ngk}{lk}'
                 f'<h2 class="muc">Câu hỏi thường gặp</h2>{hoi}'
                 f'<div class="keo"><h3>Theo dõi vàng mỗi ngày cùng Bảo Đại</h3><p>Kế hoạch vàng mỗi sáng trong nhóm Telegram. Giao dịch vàng? Nhận lại tới 45$ mỗi lot phí giao dịch.</p>'
                 f'<div class="hai" style="margin-top:12px"><a class="nut tim" href="{NHOM}">Vào nhóm Telegram</a><a class="nut vang" href="https://backcomdasan.com/">Nhận hoàn phí</a></div></div></article>'
                 f'<h2 class="muc">Kiến thức khác</h2>{luoi_kt(k)}')
-        ghi(duong, trang(duong, f'{k["tieu_de"]} | {TEN}', k["mo_ta"], f'📘 {e(k["nhom"])}', than, ld=ld, loai="article"))
+        ghi(duong, trang(duong, f'{k["tieu_de"]} | {TEN}', k["mo_ta"], f'📘 {e(k["nhom"])}', than, ld=ld, loai="article",
+                         anh=f'{WEB}/anh/tin/{k["anh"]}' if k.get("anh") in TEP_ANH else None))
     ghi("/kien-thuc/", trang("/kien-thuc/", f"Kiến thức vàng, forex và tin kinh tế cho người mới | {TEN}",
                              "Giải thích dễ hiểu: XAUUSD là gì, NFP, CPI, lịch họp Fed, giờ giao dịch vàng, chỉ số DXY, giá bạc, giá dầu, EUR/USD.",
                              "📘 Kiến thức", f'<h1 style="font-size:24px;margin-bottom:14px">Kiến thức vàng & forex</h1>{luoi_kt()}'))

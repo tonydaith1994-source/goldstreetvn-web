@@ -528,5 +528,279 @@
     "Backcom là gì? (Backcom Automatic)"
    ]
   ]
+ },
+ {
+  "slug": "cach-doc-lich-kinh-te",
+  "ma": "OANDA:XAUUSD",
+  "nhom": "Lịch kinh tế",
+  "anh": "bieu-do-nen-3.webp",
+  "tieu_de": "Cách đọc lịch kinh tế: tin Mỹ nào làm giá vàng biến động mạnh, mấy giờ ra (giờ Việt Nam)",
+  "mo_ta": "Hướng dẫn đọc lịch kinh tế cho người giao dịch vàng: cột Thực tế, Dự báo, Kỳ trước; các tin Mỹ quan trọng (NFP, CPI, Fed, PCE, trợ cấp thất nghiệp) ra lúc mấy giờ Việt Nam và thường tác động tới vàng thế nào.",
+  "h1": "Cách đọc lịch kinh tế và các tin Mỹ ảnh hưởng giá vàng",
+  "muc": [
+   [
+    "Lịch kinh tế gồm những cột gì",
+    [
+     "Mỗi dòng trên lịch kinh tế là một số liệu hoặc sự kiện: giờ công bố, đồng tiền liên quan (USD, EUR…), mức độ quan trọng, và ba con số: Thực tế (số vừa công bố), Dự báo (mức giới phân tích kỳ vọng) và Kỳ trước (số của lần công bố trước, đôi khi được điều chỉnh lại).",
+     "Điều làm giá chạy mạnh thường không phải bản thân con số, mà là độ chênh giữa Thực tế và Dự báo. Số ra đúng dự báo thì thị trường thường phản ứng ít, vì kỳ vọng đã nằm sẵn trong giá."
+    ]
+   ],
+   [
+    "Các tin Mỹ người giao dịch vàng hay theo dõi",
+    [
+     "Bảng lương phi nông nghiệp (NFP) và tỷ lệ thất nghiệp: Cục Thống kê Lao động Mỹ (BLS) công bố, thường vào thứ Sáu đầu tháng lúc 8:30 sáng giờ New York.",
+     "Chỉ số giá tiêu dùng (CPI): BLS công bố hằng tháng, khoảng giữa tháng, lúc 8:30 sáng giờ New York.",
+     "Quyết định lãi suất của Fed (FOMC): 8 cuộc họp mỗi năm theo lịch Fed công bố trước; thông báo lúc 14:00 giờ New York, họp báo của Chủ tịch Fed khoảng 14:30.",
+     "Chỉ số giá chi tiêu tiêu dùng cá nhân (PCE) và GDP: Cục Phân tích Kinh tế Mỹ (BEA) công bố, thường lúc 8:30 sáng giờ New York.",
+     "Số đơn xin trợ cấp thất nghiệp lần đầu: Bộ Lao động Mỹ công bố hằng tuần vào thứ Năm, lúc 8:30 sáng giờ New York."
+    ]
+   ],
+   [
+    "Đổi sang giờ Việt Nam",
+    [
+     "Mỹ đổi giờ hai lần mỗi năm. Khoảng từ Chủ nhật đầu tháng 11 đến Chủ nhật thứ hai của tháng 3 (giờ mùa đông), 8:30 sáng New York là 20:30 tối Việt Nam, và 14:00 New York là 2:00 sáng hôm sau ở Việt Nam.",
+     "Khoảng từ giữa tháng 3 đến đầu tháng 11 (giờ mùa hè), các mốc trên sớm hơn 1 tiếng: 8:30 New York là 19:30 Việt Nam, 14:00 New York là 1:00 sáng Việt Nam. Trang Lịch kinh tế của GoldStreetVN đã hiển thị sẵn theo giờ Việt Nam."
+    ]
+   ],
+   [
+    "Số liệu Mỹ thường tác động tới vàng thế nào",
+    [
+     "Cách hiểu phổ biến: số liệu Mỹ mạnh hơn dự báo (việc làm tăng nhiều, lạm phát cao) làm thị trường nghĩ Fed sẽ giữ lãi suất cao lâu hơn, đồng USD và lợi suất trái phiếu Mỹ thường tăng, vàng thường chịu áp lực giảm. Số liệu yếu hơn dự báo thì thường ngược lại.",
+     "Đây chỉ là xu hướng hay gặp, không phải quy luật. Phản ứng có thể đảo chiều khi số kỳ trước bị điều chỉnh mạnh, khi nhiều số liệu trong cùng bản tin trái chiều nhau (ví dụ NFP tăng nhưng thất nghiệp cũng tăng), hoặc khi tin địa chính trị lấn át."
+    ]
+   ],
+   [
+    "Lưu ý rủi ro quanh giờ tin",
+    [
+     "Sát giờ tin mạnh, spread vàng thường giãn rộng và lệnh dễ bị trượt giá; giá có thể quét cả hai chiều trong vài phút. Nhiều người chọn đứng ngoài trước và sau giờ tin, hoặc giảm khối lượng, đặt dừng lỗ rõ ràng.",
+     "Nội dung bài chỉ nhằm giải thích cách đọc lịch, không phải lời khuyên mua bán."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "Tin nào trên lịch kinh tế ảnh hưởng vàng mạnh nhất?",
+    "Thường là quyết định lãi suất của Fed, NFP và CPI của Mỹ, vì chúng thay đổi kỳ vọng về lãi suất và đồng USD. Mức độ tác động mỗi lần phụ thuộc vào độ chênh so với dự báo."
+   ],
+   [
+    "NFP ra lúc mấy giờ Việt Nam?",
+    "8:30 sáng giờ New York, tức 20:30 Việt Nam vào giờ mùa đông của Mỹ (khoảng tháng 11 – giữa tháng 3) và 19:30 vào giờ mùa hè."
+   ],
+   [
+    "Số Thực tế tốt hơn Dự báo thì vàng chắc chắn giảm?",
+    "Không chắc chắn. Đó là xu hướng thường gặp với tin Mỹ, nhưng giá còn phụ thuộc số kỳ trước, các số liệu khác trong cùng bản tin và tâm lý thị trường lúc đó."
+   ]
+  ],
+  "nguon": [
+   {
+    "ten": "Cục Thống kê Lao động Mỹ (BLS)",
+    "url": "https://www.bls.gov/schedule/"
+   },
+   {
+    "ten": "Cục Dự trữ Liên bang Mỹ (Fed)",
+    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   },
+   {
+    "ten": "Cục Phân tích Kinh tế Mỹ (BEA)",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   {
+    "ten": "Bộ Lao động Mỹ",
+    "url": "https://www.dol.gov/"
+   }
+  ],
+  "lien_ket": [
+   [
+    "/lich-kinh-te/",
+    "Lịch kinh tế hôm nay (giờ Việt Nam)"
+   ],
+   [
+    "/nfp-la-gi/",
+    "NFP là gì?"
+   ],
+   [
+    "/cpi-my-la-gi/",
+    "CPI Mỹ là gì?"
+   ],
+   [
+    "/lich-hop-fed/",
+    "Lịch họp Fed"
+   ],
+   [
+    "/chi-so-dxy-la-gi/",
+    "Chỉ số DXY và vàng"
+   ]
+  ]
+ },
+ {
+  "slug": "gia-vang-the-gioi-va-gia-vang-sjc",
+  "ma": "",
+  "nhom": "Vàng",
+  "anh": "vang-thoi-4.webp",
+  "tieu_de": "Giá vàng thế giới và giá vàng SJC khác nhau thế nào? Cách quy đổi và vì sao chênh lệch",
+  "mo_ta": "Giá vàng thế giới tính bằng USD/ounce, giá vàng SJC tính bằng VND/lượng. Công thức quy đổi, vì sao vàng miếng trong nước thường chênh với thế giới, và người giao dịch XAUUSD cần hiểu gì.",
+  "h1": "Giá vàng thế giới và giá vàng SJC khác nhau thế nào",
+  "muc": [
+   [
+    "Hai loại giá khác nhau ở đâu",
+    [
+     "Giá vàng thế giới là giá vàng giao ngay trên thị trường quốc tế (London, New York…), tính bằng đô la Mỹ cho mỗi ounce troy (1 ounce troy = 31,1035 gam). Mã giao dịch phổ biến là XAU/USD, giá chạy liên tục từ sáng thứ Hai đến sáng thứ Bảy giờ Việt Nam.",
+     "Giá vàng SJC là giá vàng miếng trong nước do doanh nghiệp niêm yết, tính bằng đồng cho mỗi lượng (cây), gồm hai giá: mua vào và bán ra. 1 lượng = 37,5 gam, tương đương khoảng 1,2057 ounce."
+    ]
+   ],
+   [
+    "Công thức quy đổi giá thế giới sang VND/lượng",
+    [
+     "Giá thế giới quy đổi (đồng/lượng) = giá USD/ounce × 1,2057 × tỷ giá USD/VND.",
+     "Ví dụ minh hoạ bằng số tròn: nếu vàng thế giới là 4.000 USD/ounce và tỷ giá 26.000 đồng/USD thì giá quy đổi ≈ 4.000 × 1,2057 × 26.000 ≈ 125,4 triệu đồng/lượng, chưa gồm thuế, phí gia công và vận chuyển. Xem giá thật trên trang Giá vàng của GoldStreetVN."
+    ]
+   ],
+   [
+    "Vì sao vàng miếng trong nước chênh với thế giới",
+    [
+     "Trong nhiều năm, theo Nghị định 24/2012/NĐ-CP, Nhà nước độc quyền sản xuất vàng miếng và xuất nhập khẩu vàng nguyên liệu để sản xuất vàng miếng. Nguồn cung vàng miếng không theo kịp nhu cầu nên giá trong nước có lúc cao hơn giá quy đổi khá nhiều.",
+     "Nghị định 232/2025/NĐ-CP sửa đổi Nghị định 24, có hiệu lực từ 10/10/2025, bỏ cơ chế Nhà nước độc quyền sản xuất vàng miếng; sản xuất vàng miếng trở thành hoạt động kinh doanh có điều kiện, phải được Ngân hàng Nhà nước cấp phép. Một số điều tiếp tục được sửa đổi sau đó, nên khi cần chi tiết hãy xem văn bản hợp nhất mới nhất của Ngân hàng Nhà nước.",
+     "Ngoài ra, giá trong nước còn gồm chi phí gia công, vận chuyển, bảo hiểm và khoảng chênh mua – bán của doanh nghiệp, và chỉ cập nhật theo giờ làm việc, trong khi giá thế giới chạy liên tục."
+    ]
+   ],
+   [
+    "Người giao dịch XAUUSD cần hiểu gì",
+    [
+     "Giao dịch XAU/USD tại sàn là giao dịch theo giá vàng thế giới, không mua bán vàng miếng và không nhận vàng vật chất. Giá SJC không quyết định lãi lỗ của lệnh XAUUSD.",
+     "Hai giá thường cùng xu hướng vì giá trong nước tham chiếu giá thế giới, nhưng khoảng chênh có thể nới rộng hoặc thu hẹp theo cung cầu trong nước và chính sách. Vì vậy không nên so trực tiếp số tăng giảm trong ngày của SJC với XAUUSD."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "1 lượng vàng bằng bao nhiêu ounce?",
+    "1 lượng (cây) = 37,5 gam ≈ 1,2057 ounce troy (1 ounce troy = 31,1035 gam)."
+   ],
+   [
+    "Vì sao giá vàng SJC cao hơn giá thế giới quy đổi?",
+    "Chủ yếu do nguồn cung vàng miếng trong nước bị quản lý chặt trong nhiều năm, cộng chi phí gia công, vận chuyển và chênh mua – bán của doanh nghiệp."
+   ],
+   [
+    "Giao dịch XAUUSD có phải mua vàng SJC không?",
+    "Không. XAUUSD là giá vàng thế giới tính bằng USD; giao dịch tại sàn là hợp đồng chênh lệch giá, không nhận vàng vật chất."
+   ]
+  ],
+  "nguon": [
+   {
+    "ten": "Nghị định 232/2025/NĐ-CP (Cơ sở dữ liệu văn bản pháp luật)",
+    "url": "https://vbpl.moj.gov.vn/"
+   },
+   {
+    "ten": "Ngân hàng Nhà nước Việt Nam",
+    "url": "https://sbv.gov.vn/"
+   },
+   {
+    "ten": "Công ty Vàng bạc Đá quý Sài Gòn (SJC)",
+    "url": "https://sjc.com.vn/"
+   }
+  ],
+  "lien_ket": [
+   [
+    "/gia-vang/",
+    "Giá vàng hôm nay"
+   ],
+   [
+    "/xauusd-la-gi/",
+    "XAUUSD là gì?"
+   ],
+   [
+    "/1-lot-vang-bao-nhieu-tien/",
+    "1 lot vàng bao nhiêu tiền?"
+   ],
+   [
+    "/chi-so-dxy-la-gi/",
+    "Chỉ số DXY và vàng"
+   ]
+  ]
+ },
+ {
+  "slug": "backcom-exness-la-gi",
+  "ma": "",
+  "nhom": "Hoàn phí",
+  "anh": "bieu-do-nen-2.webp",
+  "tieu_de": "Backcom Exness là gì? Hoàn phí giao dịch vàng có làm tăng spread không",
+  "mo_ta": "Backcom (hoàn phí) Exness là khoản trả lại một phần phí giao dịch theo mỗi lot cho trader mở tài khoản qua link đối tác. Cơ chế, có bị tăng spread không, đã có tài khoản thì làm sao, và những điều cần lưu ý.",
+  "h1": "Backcom Exness là gì, có làm tăng spread không",
+  "muc": [
+   [
+    "Backcom Exness là gì",
+    [
+     "Exness có chương trình đối tác (Partnership): người giới thiệu (đối tác, còn gọi IB) nhận hoa hồng từ Exness dựa trên khối lượng giao dịch của khách mình giới thiệu. Backcom, hay hoàn phí, là khi đối tác chia lại một phần hoa hồng đó cho chính người giao dịch.",
+     "Hoàn phí tính theo số lot đã giao dịch, lệnh lãi hay lệnh lỗ đều được tính. Ví dụ phép tính: giao dịch 10 lot vàng trong tháng, mức hoàn 8$/lot thì nhận lại 80$."
+    ]
+   ],
+   [
+    "Có bị tăng spread không",
+    [
+     "Spread do sàn đặt theo loại tài khoản, không do người nhận hoàn phí tự chỉnh. Với Backcom Automatic: link mức thường không tăng spread; link có mức hoàn phí cao hơn thì spread cũng cao hơn.",
+     "Vì vậy, khi so sánh các nơi hoàn phí, hãy cộng cả spread và hoa hồng của loại tài khoản thành tổng chi phí mỗi lot, đừng chỉ nhìn mức hoàn."
+    ]
+   ],
+   [
+    "Mức hoàn và cách nhận",
+    [
+     "Mức hoàn tham khảo của Backcom Automatic với Exness hiện là 8$/lot vàng, tuỳ loại tài khoản và link; bảng mức mới nhất và các bước đăng ký có ở trang Backcom Exness của Backcom Automatic. Hoàn phí được trả hằng ngày về tài khoản giao dịch hoặc ví.",
+     "Đã có tài khoản Exness mở không qua đối tác: có thể gửi yêu cầu đổi đối tác tới bộ phận hỗ trợ của Exness; Exness xem xét theo điều kiện riêng của họ. Cách làm từng bước có trong bài hướng dẫn của Backcom Automatic."
+    ]
+   ],
+   [
+    "Những điều cần lưu ý",
+    [
+     "Hoàn phí chỉ giảm chi phí giao dịch, không bù được lỗ và không phải lợi nhuận đảm bảo. Đừng tăng số lệnh hoặc khối lượng chỉ để lấy thêm hoàn phí.",
+     "Chỉ đăng ký qua link chính thức của đối tác, không đưa mật khẩu tài khoản giao dịch cho ai. Giao dịch vàng có đòn bẩy, rủi ro mất vốn cao."
+    ]
+   ]
+  ],
+  "hoi": [
+   [
+    "Backcom Exness có hợp pháp với sàn không?",
+    "Đây là chương trình đối tác do chính Exness vận hành; đối tác nhận hoa hồng từ Exness rồi chia lại một phần cho trader."
+   ],
+   [
+    "Lệnh lỗ có được hoàn phí không?",
+    "Có. Hoàn phí tính theo số lot đã giao dịch, không phân biệt lệnh lãi hay lỗ."
+   ],
+   [
+    "Nhận hoàn phí có làm spread cao hơn không?",
+    "Với Backcom Automatic, link mức thường không tăng spread; link có mức hoàn phí cao hơn thì spread cũng cao hơn."
+   ]
+  ],
+  "nguon": [
+   {
+    "ten": "Exness – Chương trình đối tác",
+    "url": "https://www.exness.com/partnership/"
+   },
+   {
+    "ten": "Backcom Automatic",
+    "url": "https://backcomautomatic.com/backcom-exness/"
+   }
+  ],
+  "lien_ket": [
+   [
+    "https://backcomautomatic.com/backcom-exness/",
+    "Hoàn phí Exness – bảng mức và cách đăng ký"
+   ],
+   [
+    "https://backcomautomatic.com/backcom-tra-khi-nao-co-tang-spread/",
+    "Backcom trả khi nào, có tăng spread không"
+   ],
+   [
+    "https://backcomautomatic.com/da-co-tai-khoan-nhan-backcom/",
+    "Đã có tài khoản có nhận backcom được không"
+   ],
+   [
+    "/chi-phi-giao-dich-vang/",
+    "Chi phí giao dịch vàng"
+   ],
+   [
+    "/cong-cu/tinh-lai-lo/",
+    "Tính lãi lỗ + tiền hoàn phí"
+   ]
+  ]
  }
 ]
