@@ -7,7 +7,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 python3 -c "import PIL" 2>/dev/null || pip install -q pillow
 python3 tao_web.py
-git add -A tin.json nhat_ky.txt _len 2>/dev/null || git add -A
+git add -A tin.json nhat_ky.txt _len anh_tin 2>/dev/null || git add -A
 if git diff --cached --quiet; then echo "Khong co gi moi de dua len"; else
   git commit -q -m "${1:-Cap nhat tin $(TZ=Asia/Ho_Chi_Minh date '+%d/%m %H:%M')}"
   git push -q origin HEAD:main || { git pull -q --rebase origin main && git push -q origin HEAD:main; }
