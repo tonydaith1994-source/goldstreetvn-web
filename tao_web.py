@@ -87,11 +87,12 @@ ICON = {"menu": '<path d="M4 6h16M4 12h16M4 18h16"/>', "tim": '<circle cx="11" c
         "pip": '<path d="M19 5 5 19"/><circle cx="7" cy="7" r="2.5"/><circle cx="17" cy="17" r="2.5"/>',
         "ban_do": '<rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="5"/><rect x="13" y="10" width="8" height="11"/><rect x="3" y="13" width="8" height="8"/>',
         "doi": '<path d="M4 8h15l-3-3M20 16H5l3 3"/>', "nen": '<path d="M7 3v18M17 3v18"/><rect x="5" y="7" width="4" height="8"/><rect x="15" y="9" width="4" height="6"/>',
-        "gui": '<path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/>', "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'}
+        "gui": '<path d="M21 4 3 11l6 2 2 6 3-4 5 4z"/>', "yt": '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z" fill="currentColor"/>', "link": '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/>'}
 def svg(ten, c=22):
     return (f'<svg viewBox="0 0 24 24" width="{c}" height="{c}" fill="none" stroke="currentColor" stroke-width="1.8" '
             f'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">{ICON[ten]}</svg>')
 FB = "https://www.facebook.com/profile.php?id=61597248740622"  # page Facebook mới của anh (28/11/2026)
+YT = "https://www.youtube.com/@baodaitrading"  # kênh YouTube (cùng link trên backcomdasan.com) — anh 5/12/2026 dặn thêm vào "Theo dõi chúng tôi"
 DAY = [("/thi-truong/", "Thị trường", "bieu_do"), ("/tin/moi-nhan/", "Tin tức", "tin"), ("/lich-kinh-te/", "Lịch", "lich"), ("/cong-cu/", "Công cụ", "may_tinh")]
 CHAN_COT = [("Tin tức", [("/tin/moi-nhan/", "Tin mới nhận"), ("/tin/pho-bien/", "Phổ biến nhất"), ("/tin/nong-hoi/", "Tin nóng hổi"), ("/tin-nhanh/", "Tin nhanh"), ("/phan-tich/", "Phân tích")]),
             ("Thị trường", [("/gia-vang/", "Giá vàng"), ("/tien-te/", "Tiền tệ"), ("/hang-hoa/", "Hàng hoá"), ("/chi-so/", "Chỉ số"), ("/tien-dien-tu/", "Tiền điện tử"), ("/bieu-do/", "Biểu đồ")]),
@@ -170,7 +171,7 @@ def trang(duong, tieu_de, mo_ta, tieu_de_dau, than, ld=None, phai=True, loai="we
 {noi}
 <footer><div class="chan-tren"><div class="chan-logo"><a class="logo" href="/"><img src="/logo-192.png" alt="{TEN}" width="32" height="32"><span>Gold<b>Street</b>VN</span></a>
 <p>Tin vàng, forex, lịch kinh tế và công cụ giao dịch bằng tiếng Việt. Giờ trên web là giờ Việt Nam (GMT+7).</p>
-<b style="margin-top:14px">Theo dõi chúng tôi</b><div class="mxh"><a href="{NHOM}" rel="noopener" aria-label="Nhóm Telegram">{svg("gui", 18)}</a><a href="{FB}" rel="noopener" aria-label="Facebook" class="fb">f</a><a href="{TG}" rel="noopener" aria-label="Nhắn Telegram @baodai1994">@</a></div></div>
+<b style="margin-top:14px">Theo dõi chúng tôi</b><div class="mxh"><a href="{NHOM}" rel="noopener" aria-label="Nhóm Telegram">{svg("gui", 18)}</a><a href="{FB}" rel="noopener" aria-label="Facebook" class="fb">f</a><a href="{YT}" rel="noopener" aria-label="YouTube">{svg("yt", 20)}</a><a href="{TG}" rel="noopener" aria-label="Nhắn Telegram @baodai1994">@</a></div></div>
 {chan}</div>
 <div class="chan-rr"><p class="rr">Cảnh báo rủi ro: vàng, forex và CFD có đòn bẩy, bạn có thể mất toàn bộ vốn. Tin tức và nhận định trên {TEN} chỉ để tham khảo, không phải lời khuyên đầu tư.</p>
 <p>{TEN} là trang tin của cộng đồng Bảo Đại Trading Academy. Tin do {TEN} biên tập, chỉ để tham khảo. Giá và lịch kinh tế hiển thị qua TradingView.</p>
@@ -294,7 +295,7 @@ def tin_nhanh_anh(t):  # tin nhanh không có bài riêng: ảnh kho theo nội 
 def ds_tin_anh(bai, tin=(), n=60):
     ds = [((b["ngay"], b["gio"]), tin_anh(b)) for b in bai] + [((t["ngay"], t["gio"]), tin_nhanh_anh(t)) for t in tin if not t.get("tin")]
     ds.sort(key=lambda x: x[0], reverse=True)
-    return '<div class="ds-tin-anh">' + "".join(h for _, h in ds[:n]) + "</div>"
+    return '<div class="ds-tin-anh">' + "".join(h.replace(' loading="lazy"', "").replace(" loading=lazy", "") if i < 6 else h for i, (_, h) in enumerate(ds[:n])) + "</div>"
 def tin_lon(b):
     return (f'<a class="tin-lon" href="/tin/{b["slug"]}/">{hinh(b, 1200, 675, False)}<div><span class="nhan">{e(b["loai"])}</span>'
             f'<h3>{e(b["tieu_de"])}</h3><p>{e(b["mo_ta"])}</p>{theo(b)}</div></a>')
