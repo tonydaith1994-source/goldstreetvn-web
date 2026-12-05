@@ -27,7 +27,7 @@ aside{position:sticky;top:0;z-index:20;background:var(--ben);border-bottom:1px s
 h2.muc{font-size:20px;margin:28px 0 8px;padding-bottom:8px;border-bottom:2px solid var(--dam)}
 h1{color:var(--dam)}
 .bai{max-width:780px}.bai h1{font-size:clamp(24px,4vw,32px);line-height:1.28;margin:8px 0 10px}.bai .sapo{font-weight:500;font-size:17px;color:#cfd8e6;margin:14px 0}
-.bai p{margin:0 0 14px;font-size:16.5px;line-height:1.75}.nguon{border-left:3px solid var(--vang);padding:8px 12px;color:var(--mo);font-size:14px;background:#1a2230;margin:18px 0}
+.bai p{margin:0 0 14px;font-size:16.5px;line-height:1.75}.nguon{border-left:3px solid var(--vang);padding:8px 12px;color:var(--mo);font-size:14px;background:#1a2230;margin:18px 0}.nguon b{color:var(--vang)}.nguon a{color:inherit;text-decoration:underline}
 .keo{background:linear-gradient(135deg,#231a4d,#1b2a3f);border:1px solid #3b3480;border-radius:6px;padding:18px;margin:22px 0}.keo h3{font-size:18px;margin-bottom:6px}.keo p{color:#c9cfe0;font-size:14.5px;margin:0}
 .hai{display:flex;gap:10px;flex-wrap:wrap}.hai .nut{flex:1;min-width:180px}
 table{width:100%;border-collapse:collapse;font-size:14px;background:var(--the);border:1px solid var(--vien)}

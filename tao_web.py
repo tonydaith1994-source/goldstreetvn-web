@@ -141,6 +141,21 @@ THI_TRUONG = tv("market-overview", {"colorTheme": CHU_DE, "dateRange": "1D", "sh
 BAI = sorted(D["bai"], key=lambda b: (b["ngay"], b["gio"]), reverse=True)
 TIN = sorted(D["tin_nhanh"], key=lambda t: (t["ngay"], t["gio"]), reverse=True)
 
+# Nguồn bài: chỉ ghi NƠI PHÁT RA TIN GỐC (Reuters, Fed, BLS…), bài đứng tên GoldStreetVN tổng hợp.
+# Trang tổng hợp lại (Investing, VNWallStreet, CafeF, Vietstock, Telegram) KHÔNG BAO GIỜ hiện tên.
+CAM_NGUON = ("investing", "wallstreet", "wall street", "vnws", "t.me", "telegram", "cafef", "vietstock")
+def nguon_html(ng):
+    ds = ng if isinstance(ng, list) else ([{"ten": x.strip()} for x in ng.split(",")] if ng else [])
+    ok = []
+    for x in ds:
+        x = x if isinstance(x, dict) else {"ten": str(x)}
+        ten, url = (x.get("ten") or "").strip(), (x.get("url") or "").strip()
+        if not ten or any(c in (ten + " " + url).lower() for c in CAM_NGUON):
+            continue
+        ok.append(f'<a href="{e(url)}" rel="nofollow noopener" target="_blank">{e(ten)}</a>' if url.startswith("http") else e(ten))
+    theo = f" · Theo {', '.join(ok)}" if ok else ""
+    return f'<div class="nguon"><b>{TEN} tổng hợp</b>{theo}</div>'
+
 def the_bai(b):
     return (f'<a class="the-bai" href="/tin/{b["slug"]}/"><span class="nhan">{e(b["loai"])}</span><span class="nho">{b["gio"]} · {b["ngay"][8:]}/{b["ngay"][5:7]}</span>'
             f'<h2>{e(b["tieu_de"])}</h2><p>{e(b["mo_ta"])}</p></a>')
@@ -205,6 +220,7 @@ def tao():
         than = (f'<article class="bai"><span class="nhan">{e(b["loai"])}</span><span class="nho">{ngay_vn(b["ngay"])} · {b["gio"]} (giờ VN)</span>'
                 f'<h1>{e(b["tieu_de"])}</h1><p class="sapo">{e(b["mo_ta"])}</p>'
                 + "".join(f"<p>{e(p)}</p>" for p in b["than"])
+                + nguon_html(b.get("nguon"))
                 + f'<div class="keo"><h3>Nhận tin nóng + kế hoạch vàng mỗi sáng</h3><p>Vào nhóm Telegram của Bảo Đại để nhận tin như thế này sớm nhất. Đang giao dịch vàng? Nhận lại tới 45$ mỗi lot phí giao dịch.</p>'
                 f'<div class="hai" style="margin-top:12px"><a class="nut tim" href="{NHOM}">Vào nhóm Telegram</a><a class="nut vang" href="https://backcomdasan.com/">Nhận hoàn phí</a></div></div>'
                 f'</article>{SAN_HTML}<h2 class="muc">Tin khác</h2>{khac}')
