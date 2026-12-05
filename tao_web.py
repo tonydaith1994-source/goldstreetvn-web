@@ -242,6 +242,12 @@ def nguon_html(ng):
 KHO_ANH = json.loads((GOC / "anh_tin" / "kho.json").read_text(encoding="utf-8-sig"))
 TEP_ANH = {x["tep"] for x in KHO_ANH}
 def _co(tag, chu): return re.search(r"(?<!\w)" + re.escape(tag) + r"(?!\w)", chu) is not None
+def diem_anh(k, chu):  # điểm ảnh theo nội dung: từ khoá khớp (dài = nặng), chủ đề ở ĐẦU tin (45 ký tự đầu) nhân 3 — ảnh phải đúng chủ đề chính
+    d, dau = 0, 999
+    for t in k["tag"]:
+        m = re.search(r"(?<!\w)" + re.escape(t) + r"(?!\w)", chu)
+        if m: d += len(t.split()) * (3 if m.start() < 45 else 1); dau = min(dau, m.start())
+    return d + (0.001 * (999 - dau) if d else 0)  # hoà điểm ⇒ chủ đề nhắc TRƯỚC thắng
 def gan_anh():
     """`anh` trong tin.json nếu có; không có ⇒ tự chọn theo từ khoá loai/tieu_de (cố định, 2 bài liền nhau không trùng ảnh)."""
     anh, truoc = {}, None
@@ -249,7 +255,7 @@ def gan_anh():
         a = b.get("anh")
         if a not in TEP_ANH:
             chu = unicodedata.normalize("NFC", b["tieu_de"] + " " + b["loai"]).lower()
-            diem = [(sum(len(t.split()) for t in x["tag"] if _co(t, chu)), x["tep"]) for x in KHO_ANH]
+            diem = [(diem_anh(x, chu), x["tep"]) for x in KHO_ANH]
             cao = max(d for d, _ in diem)
             ung = [t for d, t in diem if d == cao and t != truoc] if cao else [t for t in TEP_ANH if t.startswith("bieu-do") and t != truoc]
             ung = ung or [t for d, t in diem if d == cao]
@@ -282,7 +288,7 @@ def tin_anh(b):  # 1 dòng danh sách tin: ảnh trái · tiêu đề đậm · 
     return f'<a class="tin-anh" href="/tin/{b["slug"]}/">{hinh(b)}<div><h3>{e(b["tieu_de"])}</h3><p>{e(b["mo_ta"])}</p>{theo(b)}</div></a>'
 def anh_tin_nhanh(t):  # tin nhanh không có ảnh riêng ⇒ chọn ảnh trong kho theo từ khoá nội dung (cố định theo tin)
     chu = unicodedata.normalize("NFC", t["chu"]).lower()
-    diem = [(sum(len(x.split()) for x in k["tag"] if _co(x, chu)), k["tep"]) for k in KHO_ANH]
+    diem = [(diem_anh(k, chu), k["tep"]) for k in KHO_ANH]
     cao = max(d for d, _ in diem)
     ung = sorted([f for d, f in diem if d == cao] if cao else [f for f in TEP_ANH if f.startswith("bieu-do")] or sorted(TEP_ANH))
     return sorted(ung, key=lambda f: hashlib.md5((t["ngay"] + t["gio"] + t["chu"][:40] + f).encode()).hexdigest())[0]
@@ -353,9 +359,21 @@ def bang_lich(ngan=False, tien=None):
             + "".join(rows) + ("" if len(rows) > 1 else '<tr><td colspan="7" class="nho" style="text-align:center;padding:14px">Không có sự kiện quan trọng trong ngày này (cuối tuần / ngày nghỉ). Xem lịch cả tuần bên dưới.</td></tr>')
             + "</tbody></table></div>")
 
+def kiem_anh():
+    """LUẬT ẢNH: ảnh tin / bài phải LIÊN QUAN NỘI DUNG (chủ đề ở đầu tin quyết định). Tin không khớp từ khoá ảnh nào trong
+    anh_tin/kho.json ⇒ đang dùng ảnh biểu đồ chung ⇒ in ra để bổ sung tag (hoặc thêm ảnh Unsplash đúng chủ đề) — không chặn dựng."""
+    thieu = []
+    for t in D["tin_nhanh"][:200]:
+        chu = unicodedata.normalize("NFC", t["chu"]).lower()
+        if not max(diem_anh(k, chu) for k in KHO_ANH): thieu.append(f'tin_nhanh {t["ngay"]} {t["gio"]}: {t["chu"][:90]}')
+    for b in D["bai"]:
+        chu = unicodedata.normalize("NFC", b["tieu_de"] + " " + b["loai"]).lower()
+        if not b.get("anh") and not max(diem_anh(k, chu) for k in KHO_ANH): thieu.append(f'bai {b["slug"]}: {b["tieu_de"][:90]}')
+    if thieu: print(f"ANH CHUA KHOP NOI DUNG ({len(thieu)}) — thêm tag vào anh_tin/kho.json:", *thieu[:30], sep="\n  ")
 def tao():
     global HOP_MOI, HOP_PHO_BIEN
     kiem_tin()
+    kiem_anh()
     chep_anh()
     HOP_MOI, HOP_PHO_BIEN = hop_moi(), hop_pho_bien()
     (LEN / "tin").mkdir(parents=True, exist_ok=True)

@@ -60,7 +60,6 @@
    "vàng",
    "dự trữ vàng",
    "kho vàng",
-   "ngân hàng trung ương",
    "imf",
    "gold reserves",
    "vault"
@@ -172,9 +171,10 @@
   "tag": [
    "fed",
    "lãi suất",
-   "ngân hàng",
    "federal reserve",
-   "us economy"
+   "us economy",
+   "ngân hàng anh",
+   "boe"
   ],
   "nguon": "https://images.unsplash.com/photo-1633059050703-0f1b50828402",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -221,7 +221,6 @@
   "tag": [
    "chứng khoán",
    "cổ phiếu",
-   "thị trường",
    "stock market",
    "screen",
    "nasdaq",
@@ -239,7 +238,6 @@
    "chứng khoán",
    "s&p 500",
    "cổ phiếu",
-   "thị trường",
    "stock ticker",
    "nasdaq",
    "vốn hoá",
@@ -256,7 +254,6 @@
    "biểu đồ",
    "phân tích kỹ thuật",
    "lao dốc",
-   "thị trường",
    "candlestick",
    "chart",
    "cổ phiếu",
@@ -275,7 +272,6 @@
   "tag": [
    "biểu đồ",
    "phân tích kỹ thuật",
-   "thị trường",
    "forex",
    "chart",
    "trading",
@@ -294,7 +290,6 @@
   "mo_ta": "Bảng giá nhiều thị trường",
   "tag": [
    "biểu đồ",
-   "thị trường",
    "dxy",
    "chỉ số",
    "chart",
@@ -386,7 +381,9 @@
    "euro",
    "ecb",
    "eurozone",
-   "europe"
+   "europe",
+   "pháp",
+   "đức"
   ],
   "nguon": "https://images.unsplash.com/photo-1594811815859-c354d5afc3dc",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -399,7 +396,11 @@
    "eu",
    "ecb",
    "euro",
-   "europe"
+   "europe",
+   "pháp",
+   "đức",
+   "ý",
+   "tây ban nha"
   ],
   "nguon": "https://images.unsplash.com/photo-1774771759351-5ea38c80b041",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -427,7 +428,9 @@
    "tokyo",
    "yên",
    "japan",
-   "bank of japan"
+   "bank of japan",
+   "nhật",
+   "ngân hàng trung ương nhật"
   ],
   "nguon": "https://images.unsplash.com/photo-1513407030348-c983a97b98d8",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -439,7 +442,8 @@
    "nhật bản",
    "boj",
    "tokyo",
-   "japan"
+   "japan",
+   "nhật"
   ],
   "nguon": "https://images.unsplash.com/photo-1779275859289-9bcf24ee065a",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -509,7 +513,9 @@
    "eur",
    "eur/usd",
    "châu âu",
-   "ecb"
+   "ecb",
+   "gbp/usd",
+   "bảng anh"
   ],
   "nguon": "https://images.unsplash.com/photo-1621280336935-ed7cae618aac",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -576,7 +582,11 @@
    "tăng trưởng",
    "gdp",
    "kinh tế",
-   "construction"
+   "construction",
+   "sản lượng công nghiệp",
+   "pmi",
+   "sản xuất",
+   "công nghiệp"
   ],
   "nguon": "https://images.unsplash.com/photo-1429497419816-9ca5cfb4571a",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -633,7 +643,14 @@
    "xung đột",
    "quân sự",
    "căng thẳng",
-   "warship"
+   "warship",
+   "eo biển hormuz",
+   "hormuz",
+   "iran",
+   "chiến đấu cơ",
+   "f-16",
+   "tên lửa",
+   "israel"
   ],
   "nguon": "https://images.unsplash.com/photo-1708342421457-9c59f4843fe1",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -646,7 +663,12 @@
    "quân sự",
    "trung đông",
    "căng thẳng",
-   "navy"
+   "navy",
+   "hormuz",
+   "iran",
+   "israel",
+   "biển đỏ",
+   "houthi"
   ],
   "nguon": "https://images.unsplash.com/photo-1685178362030-9b574eb9ae7c",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
@@ -743,7 +765,16 @@
    "nvidia",
    "chip",
    "tech",
-   "data center"
+   "data center",
+   "doanh thu openai",
+   "oracle",
+   "microsoft",
+   "google",
+   "meta",
+   "điện toán đám mây",
+   "nebius",
+   "coreweave",
+   "10-q"
   ],
   "nguon": "https://images.unsplash.com/photo-1584169417032-d34e8d805e8b",
   "giay_phep": "Unsplash License (https://unsplash.com/license) – miễn phí, dùng thương mại, không bắt buộc ghi công"
