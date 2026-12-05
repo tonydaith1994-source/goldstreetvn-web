@@ -30,7 +30,7 @@ def ve_bieu_tuong():
     shutil.copy(LEN / "logo-192.png", LEN / "apple-touch-icon.png")
 
 # ---------- khung trang ----------
-CHU_DE = "dark"  # giao diện: bố cục Investing, màu tối (anh chọn 4/12/2026)
+CHU_DE = "dark"  # giao diện: bố cục Investing, màu tối THAN CHÌ + VÀNG KIM (anh chọn 4/12, đổi bảng màu than chì 5/12/2026)
 CSS = (GOC / "giao_dien_investing_toi.css").read_text(encoding="utf-8-sig")
 GTM = """<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PSQBDFJR"></script><script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());</script>"""
 
@@ -65,15 +65,15 @@ import trang_them
 CSS += trang_them.CSS_THEM
 # ảnh bài + 2 hộp cột phải (Tin mới nhận, Phổ biến nhất) — cùng màu tối kiểu Investing
 CSS += (".the-bai.co-anh{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px;align-items:start}"
-        ".the-bai img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;border:1px solid var(--vien);background:#1f2a3c}"
+        ".the-bai img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:4px;border:1px solid var(--vien);background:#262930}"
         ".the-bai.co-anh h2{margin-top:2px}"
         "@media(max-width:600px){.the-bai.co-anh{grid-template-columns:118px minmax(0,1fr);gap:12px}.the-bai.co-anh p{display:none}.the-bai.co-anh h2{font-size:15.5px}}"
-        ".anh-bai{margin:4px 0 16px}.anh-bai img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--vien);background:#1f2a3c}"
+        ".anh-bai{margin:4px 0 16px}.anh-bai img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:6px;border:1px solid var(--vien);background:#262930}"
         ".anh-bai figcaption{color:var(--mo);font-size:12px;margin-top:6px}"
         ".ds-tin{list-style:none}.ds-tin li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--vien);font-size:14px;line-height:1.4}"
         ".ds-tin li:last-child{border-bottom:0}.ds-tin .gio{min-width:40px;font-size:12.5px}.ds-tin a:hover,.ds-pb a:hover{color:var(--vang)}"
         ".ds-pb{list-style:none;counter-reset:pb}.ds-pb li{counter-increment:pb;display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--vien);font-size:14px;line-height:1.4}"
-        ".ds-pb li:last-child{border-bottom:0}.ds-pb li:before{content:counter(pb);flex:none;width:22px;height:22px;border-radius:50%;background:#1f2a3c;color:var(--vang);font:700 12px/22px Roboto,Arial,sans-serif;text-align:center}"
+        ".ds-pb li:last-child{border-bottom:0}.ds-pb li:before{content:counter(pb);flex:none;width:22px;height:22px;border-radius:50%;background:#262930;color:var(--vang);font:700 12px/22px Roboto,Arial,sans-serif;text-align:center}"
         ".hop-tin .xem-them{display:inline-block;margin-top:8px;color:var(--vang);font-size:13px;font-weight:700}.pb-ghi{margin-top:6px}")
 CSS += trang_them.CSS_INV  # bố cục học từ vn.investing.com lần 2 (anh 5/12/2026): đầu trang 2 tầng + tìm kiếm, chân trang, thanh đáy điện thoại…
 
@@ -155,7 +155,7 @@ def trang(duong, tieu_de, mo_ta, tieu_de_dau, than, ld=None, phai=True, loai="we
 <link rel="canonical" href="{url}">
 <link rel="icon" href="/favicon.png" type="image/png"><link rel="icon" href="/logo-192.png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:site_name" content="{TEN}"><meta property="og:type" content="{loai}"><meta property="og:title" content="{e(tieu_de)}"><meta property="og:description" content="{e(mo_ta)}"><meta property="og:url" content="{url}"><meta property="og:image" content="{anh or WEB + "/logo-512.png"}">{'<meta name="twitter:card" content="summary_large_image">' if anh else ""}<meta property="og:locale" content="vi_VN">
-<meta name="theme-color" content="#0f1520">
+<meta name="theme-color" content="#131417">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>{CSS}</style>{them_dau}{ldt}
 </head>
