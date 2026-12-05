@@ -118,7 +118,7 @@ def trang(duong, tieu_de, mo_ta, tieu_de_dau, than, ld=None, phai=True, loai="we
 <div class="dau">{tieu_de_dau}</div>
 {noi}
 <footer><p class="rr">Cảnh báo rủi ro: vàng, forex và CFD có đòn bẩy, bạn có thể mất toàn bộ vốn. Tin tức và nhận định trên {TEN} chỉ để tham khảo, không phải lời khuyên đầu tư.</p>
-<p>{TEN} là trang tin của cộng đồng Bảo Đại Trading Academy. Tin được viết lại và tóm tắt từ các nguồn có ghi rõ trong từng bài. Giá và lịch kinh tế hiển thị qua TradingView.</p>
+<p>{TEN} là trang tin của cộng đồng Bảo Đại Trading Academy. Tin do {TEN} biên tập, chỉ để tham khảo. Giá và lịch kinh tế hiển thị qua TradingView.</p>
 <p>Công khai: chúng tôi nhận hoa hồng từ sàn khi bạn đăng ký hoàn phí qua link đối tác; chúng tôi không phải sàn giao dịch, không giữ tiền của bạn. Liên hệ: Telegram @baodai1994 · Huế, Việt Nam.</p>
 <p>Hoàn phí giao dịch: <a href="https://backcomautomatic.com/" style="text-decoration:underline">Backcom Automatic</a> · <a href="https://backcomdasan.com/" style="text-decoration:underline">backcomdasan.com</a> · <a href="/nha-moi-gioi/" style="text-decoration:underline">Sàn có hoàn phí</a></p>
 <p>© 2026 {TEN}</p></footer>
@@ -205,8 +205,7 @@ def tao():
         than = (f'<article class="bai"><span class="nhan">{e(b["loai"])}</span><span class="nho">{ngay_vn(b["ngay"])} · {b["gio"]} (giờ VN)</span>'
                 f'<h1>{e(b["tieu_de"])}</h1><p class="sapo">{e(b["mo_ta"])}</p>'
                 + "".join(f"<p>{e(p)}</p>" for p in b["than"])
-                + f'<p class="nguon">Nguồn: {e(b["nguon"])} Bài viết do {TEN} biên tập lại, chỉ để tham khảo.</p>'
-                f'<div class="keo"><h3>Nhận tin nóng + kế hoạch vàng mỗi sáng</h3><p>Vào nhóm Telegram của Bảo Đại để nhận tin như thế này sớm nhất. Đang giao dịch vàng? Nhận lại tới 45$ mỗi lot phí giao dịch.</p>'
+                + f'<div class="keo"><h3>Nhận tin nóng + kế hoạch vàng mỗi sáng</h3><p>Vào nhóm Telegram của Bảo Đại để nhận tin như thế này sớm nhất. Đang giao dịch vàng? Nhận lại tới 45$ mỗi lot phí giao dịch.</p>'
                 f'<div class="hai" style="margin-top:12px"><a class="nut tim" href="{NHOM}">Vào nhóm Telegram</a><a class="nut vang" href="https://backcomdasan.com/">Nhận hoàn phí</a></div></div>'
                 f'</article>{SAN_HTML}<h2 class="muc">Tin khác</h2>{khac}')
         ghi(duong, trang(duong, f'{b["tieu_de"]} | {TEN}', b["mo_ta"], f'📰 {e(b["loai"])}', than, ld=ld, loai="article",

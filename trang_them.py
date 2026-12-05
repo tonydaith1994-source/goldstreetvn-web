@@ -591,7 +591,7 @@ def tao_them(w):
     for t, s in TIN_MUC:
         ds = [b for b in BAI if b["loai"] == t]
         than = h1(f"Tin {t.lower()} mới nhất") + ("".join(the_bai(b) for b in ds) or '<p class="nho">Chưa có bài trong mục này, xem <a href="/tin/" style="color:var(--vang)">tất cả tin</a>.</p>') + cuoi
-        dat(f"/tin/{s}/", f"Tin {t.lower()} mới nhất hôm nay | GoldStreetVN", f"Tổng hợp tin {t.lower()} mới nhất bằng tiếng Việt, viết lại dễ hiểu, có ghi nguồn, cập nhật nhiều lần mỗi ngày.",
+        dat(f"/tin/{s}/", f"Tin {t.lower()} mới nhất hôm nay | GoldStreetVN", f"Tổng hợp tin {t.lower()} mới nhất bằng tiếng Việt, viết dễ hiểu, cập nhật nhiều lần mỗi ngày.",
             f"📰 Tin tức · {e(t)}", than)
     than = h1("Tin nhanh thị trường", "Tin ngắn cập nhật nhiều lần mỗi ngày, giờ Việt Nam. Chấm đỏ là tin nóng có thể làm vàng/USD biến động mạnh.") + w.dong_tin() + cuoi
     dat("/tin-nhanh/", "Tin nhanh vàng, forex, kinh tế – cập nhật liên tục | GoldStreetVN",
