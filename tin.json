@@ -1,6 +1,49 @@
 {
  "tin_nhanh": [
   {
+   "ngay": "2026-12-06",
+   "gio": "09:10",
+   "nong": true,
+   "chu": "Cuộc họp chính sách Fed diễn ra ngày 8–9/12, kèm bản Dự báo kinh tế (SEP); thị trường sẽ chú ý lộ trình lãi suất và đồ thị chấm.",
+   "tin": "fed-hop-8-9-12-can-theo-doi-vang-usd-tuan-toi",
+   "nguon": [
+    {
+     "ten": "Fed",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    }
+   ]
+  },
+  {
+   "ngay": "2026-12-06",
+   "gio": "09:05",
+   "nong": false,
+   "chu": "Lực lượng Houthi tuyên bố đã đánh trúng khu tài chính ở thủ đô Riyadh của Ả Rập Xê Út; chưa có xác nhận độc lập về thiệt hại."
+  },
+  {
+   "ngay": "2026-12-06",
+   "gio": "09:00",
+   "nong": true,
+   "chu": "Vệ binh Cách mạng Iran cho biết năm tàu chở dầu 'vi phạm' đã phát nổ khi chuyển tải hàng giữa các tàu ở phía đông eo biển Hormuz; chưa có kiểm chứng độc lập."
+  },
+  {
+   "ngay": "2026-12-06",
+   "gio": "08:55",
+   "nong": false,
+   "chu": "Qatar cho biết tình trạng bất khả kháng của QatarEnergy sẽ được gia hạn định kỳ tuỳ theo mức độ thông tàu qua eo Hormuz."
+  },
+  {
+   "ngay": "2026-12-06",
+   "gio": "08:50",
+   "nong": false,
+   "chu": "Ngoại trưởng Iran nói cửa thoả thuận với Mỹ vẫn mở nếu Mỹ chấp thuận các biện pháp Tehran đề ra; Iran sẵn sàng cho cả ngoại giao lẫn một cuộc chiến mới."
+  },
+  {
+   "ngay": "2026-12-06",
+   "gio": "08:45",
+   "nong": false,
+   "chu": "Ả Rập Xê Út đặt giá bán chính thức dầu Arab Light sang châu Á tháng 1 thấp hơn giá trung bình Oman/Dubai 8 USD/thùng."
+  },
+  {
    "ngay": "2026-12-05",
    "gio": "23:13",
    "nong": false,
@@ -278,6 +321,35 @@
   }
  ],
  "bai": [
+  {
+   "slug": "fed-hop-8-9-12-can-theo-doi-vang-usd-tuan-toi",
+   "loai": "Kinh tế",
+   "ngay": "2026-12-06",
+   "gio": "09:10",
+   "tieu_de": "Tuần tới: Fed họp ngày 8–9/12 và những điều cần theo dõi với vàng, USD",
+   "mo_ta": "Cuộc họp Fed 8–9/12 có kèm Dự báo kinh tế mới; cùng với Trung Đông và dầu, đây là các yếu tố định hướng vàng và USD tuần tới.",
+   "than": [
+    "Theo lịch công bố của Fed, cuộc họp chính sách tiền tệ tháng 12 diễn ra ngày 8–9/12 và là kỳ họp có kèm Bản tóm tắt dự báo kinh tế (SEP). Đây thường là cuộc họp được thị trường theo dõi sát nhất trong quý vì ngoài quyết định lãi suất còn có đồ thị chấm về lộ trình lãi suất.",
+    "Bối cảnh trước cuộc họp khá phức tạp. Cuối tuần trước vàng thế giới tiến sát mốc 3.800 USD/ounce và có tuần tăng thứ hai liên tiếp sau báo cáo việc làm Mỹ yếu hơn kỳ vọng, trong khi OECD dự báo Fed vẫn còn tăng lãi suất thêm hai lần. Hai tín hiệu này kéo về hai hướng khác nhau, nên thông điệp của Fed sẽ rất đáng chú ý.",
+    "Ở mặt trận địa chính trị, Hormuz tiếp tục là điểm nóng: Mỹ phong tỏa cảng Iran, Qatar gia hạn bất khả kháng với xuất khẩu năng lượng, còn giá dầu giảm khoảng 1,5 % trong phiên 4/12. Diễn biến này tác động tới kỳ vọng lạm phát và do đó tới lãi suất.",
+    "Vì sao quan trọng với vàng và USD: vàng không sinh lãi nên nhạy với lãi suất thực và USD. Nếu đồ thị chấm cho thấy lãi suất cao kéo dài, USD thường được hỗ trợ và vàng chịu sức ép; ngược lại, thông điệp mềm mỏng hơn thường có lợi cho vàng. Căng thẳng Trung Đông lại có thể hỗ trợ nhu cầu trú ẩn, nên giá phản ứng có thể giằng co.",
+    "Cần theo dõi gì tiếp: nội dung tuyên bố sau cuộc họp ngày 9/12 và họp báo của Chủ tịch Fed, đồ thị chấm trong SEP, diễn biến thông tàu qua Hormuz và giá dầu, cùng phản ứng của chỉ số USD. Đây là các điểm cần theo dõi, không phải dự đoán giá."
+   ],
+   "nguon": [
+    {
+     "ten": "Fed",
+     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+    },
+    {
+     "ten": "OECD"
+    },
+    {
+     "ten": "Vietstock",
+     "url": "https://vietstock.vn/hang-hoa.htm"
+    }
+   ],
+   "anh": "fed-1.webp"
+  },
   {
    "slug": "oecd-du-bao-fed-tang-lai-them-hai-lan-nang-du-bao-tang-truong-4-12-2026",
    "loai": "Kinh tế",
