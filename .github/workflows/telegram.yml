@@ -1,0 +1,35 @@
+name: Dang bai Telegram 11h va 15h
+# Robot đăng 1 bài tin GoldStreetVN lên kênh @BDtradingacademy1994 (anh Bảo Đại 6/12/2026).
+# 04:00 UTC = 11:00 VN · 08:00 UTC = 15:00 VN. Mã bot: Secret TELEGRAM_BOT_TOKEN (anh tự cất).
+on:
+  schedule:
+    - cron: "0 4 * * *"
+    - cron: "0 8 * * *"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+jobs:
+  dang:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Dang bai
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python tele/tele_dang.py
+      - name: Luu danh sach da dang
+        run: |
+          git config user.name "goldstreetvn-robot"
+          git config user.email "robot@goldstreetvn.com"
+          git add tele/da_dang.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Telegram da dang $(TZ=Asia/Ho_Chi_Minh date '+%H:%M')"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1
